@@ -7,7 +7,7 @@
       "kind": "textAnimation",
       "version": 1,
       "category": "Trending 2027",
-      "bundleUrl": "https://cdn.jsdelivr.net/gh/<YOUR_GITHUB_USER>/montage-assets@main/animations/kinetic_pop_2027.json"
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/kinetic_pop_2027.json"
     },
     {
       "id": "luxury_editorial_2027",
@@ -15,7 +15,31 @@
       "kind": "textStyle",
       "version": 1,
       "category": "Editorial",
-      "bundleUrl": "https://cdn.jsdelivr.net/gh/<YOUR_GITHUB_USER>/montage-assets@main/text_styles/luxury_editorial_2027.json"
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/text_styles/luxury_editorial_2027.json"
+    },
+    {
+      "id": "whip_zoom_2027",
+      "name": "Whip Zoom In",
+      "kind": "videoAnimation",
+      "version": 1,
+      "category": "Motion",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/video_animations/whip_zoom_2027.json"
+    },
+    {
+      "id": "hyper_whip_pan_2027",
+      "name": "Hyper Whip Pan",
+      "kind": "transition",
+      "version": 1,
+      "category": "Whip",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/hyper_whip_pan_2027.json"
+    },
+    {
+      "id": "cyberpunk_vhs_2027",
+      "name": "Cyberpunk VHS",
+      "kind": "videoEffect",
+      "version": 1,
+      "category": "Retro",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/cyberpunk_vhs_2027.json"
     }
   ]
 }

@@ -1,0 +1,21 @@
+{
+  "id": "cyberpunk_vhs_2027",
+  "name": "Cyberpunk VHS",
+  "version": 1,
+  "type": "videoEffect",
+  "colorMatrix": [
+    1.15, 0.0, 0.12, 0.0, -8.0,
+    0.0, 0.96, 0.08, 0.0, -4.0,
+    0.08, 0.04, 1.25, 0.0, 6.0,
+    0.0, 0.0, 0.0, 1.0, 0.0
+  ],
+  "effectParams": {
+    "rgbSplitPx": 3.5,
+    "glowIntensity": 0.35,
+    "vignette": 0.55,
+    "grain": 0.25,
+    "scanlines": 0.2,
+    "shakeAmplitude": 1.4,
+    "pulseSpeed": 1.5
+  }
+}
