@@ -98,6 +98,54 @@
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/elastic_morph.json"
     },
     {
+      "id": "film_trailer_reveal",
+      "name": "Film Trailer Reveal",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Cinematic",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/film_trailer_reveal.json"
+    },
+    {
+      "id": "slow_zoom_title",
+      "name": "Slow Zoom Title",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Cinematic",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/slow_zoom_title.json"
+    },
+    {
+      "id": "cinematic_mask_reveal",
+      "name": "Cinematic Mask Reveal",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Cinematic",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/cinematic_mask_reveal.json"
+    },
+    {
+      "id": "swiss_editorial",
+      "name": "Swiss Editorial",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Editorial & Luxury",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/swiss_editorial.json"
+    },
+    {
+      "id": "luxury_serif_reveal",
+      "name": "Luxury Serif Reveal",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Editorial & Luxury",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/luxury_serif_reveal.json"
+    },
+    {
+      "id": "brutalist_slam",
+      "name": "Brutalist Slam",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Editorial & Luxury",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/brutalist_slam.json"
+    },
+    {
       "id": "luxury_editorial_2027",
       "name": "Luxury Editorial",
       "kind": "textStyle",

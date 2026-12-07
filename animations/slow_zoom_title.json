@@ -1,0 +1,28 @@
+{
+  "id": "slow_zoom_title",
+  "name": "Slow Zoom Title",
+  "version": 1,
+  "duration": 2.0,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "none",
+      "delay": 0.0,
+      "direction": "forward"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.25, "value": 1.0, "curve": "easeInOut" },
+      { "t": 0.82, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeInOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.88, "curve": "linear" },
+      { "t": 1.0, "value": 1.08, "curve": "easeInOut" }
+    ]
+  }
+}

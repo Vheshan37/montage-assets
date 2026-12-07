@@ -1,0 +1,40 @@
+{
+  "id": "brutalist_slam",
+  "name": "Brutalist Slam",
+  "version": 1,
+  "duration": 1.0,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "line",
+      "delay": 0.07,
+      "direction": "forward"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.08, "value": 1.0, "curve": "easeOut" },
+      { "t": 0.88, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "offsetX": [
+      { "t": 0.0, "value": -90.0, "curve": "linear" },
+      { "t": 0.16, "value": 4.0, "curve": "easeIn" },
+      { "t": 0.24, "value": 0.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.35, "curve": "linear" },
+      { "t": 0.16, "value": 0.94, "curve": "easeIn" },
+      { "t": 0.28, "value": 1.0, "curve": "easeOut" }
+    ],
+    "shakeX": [
+      { "t": 0.16, "value": 0.0, "curve": "linear" },
+      { "t": 0.2, "value": 7.0, "curve": "linear" },
+      { "t": 0.24, "value": -5.0, "curve": "linear" },
+      { "t": 0.28, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

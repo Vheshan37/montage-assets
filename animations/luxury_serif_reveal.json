@@ -1,0 +1,36 @@
+{
+  "id": "luxury_serif_reveal",
+  "name": "Luxury Serif Reveal",
+  "version": 1,
+  "duration": 1.6,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "word",
+      "delay": 0.09,
+      "direction": "forward"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.35, "value": 1.0, "curve": "easeInOut" },
+      { "t": 0.84, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeInOut" }
+    ],
+    "tracking": [
+      { "t": 0.0, "value": 16.0, "curve": "linear" },
+      { "t": 0.52, "value": 1.0, "curve": "easeOut" }
+    ],
+    "offsetY": [
+      { "t": 0.0, "value": 10.0, "curve": "linear" },
+      { "t": 0.48, "value": 0.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 4.0, "curve": "linear" },
+      { "t": 0.35, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}
