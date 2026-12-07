@@ -1,0 +1,49 @@
+{
+  "id": "cube_face_rotation_3d",
+  "name": "Cube Face Rotation",
+  "version": 2,
+  "durationMs": 750,
+  "opticalFlow": false,
+  "outgoingTracks": {
+    "offsetX": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.5, "value": -180.0, "curve": "easeInOut" },
+      { "t": 1.0, "value": -420.0, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.5, "value": 0.84, "curve": "easeInOut" },
+      { "t": 1.0, "value": 0.75, "curve": "easeIn" }
+    ],
+    "rotateY": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": -1.57, "curve": "easeInOut" }
+    ],
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.92, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "offsetX": [
+      { "t": 0.0, "value": 420.0, "curve": "easeIn" },
+      { "t": 0.5, "value": 180.0, "curve": "easeInOut" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.75, "curve": "easeIn" },
+      { "t": 0.5, "value": 0.84, "curve": "easeInOut" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "rotateY": [
+      { "t": 0.0, "value": 1.57, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeInOut" }
+    ],
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.08, "value": 1.0, "curve": "easeOut" },
+      { "t": 1.0, "value": 1.0, "curve": "linear" }
+    ]
+  }
+}

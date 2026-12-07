@@ -696,6 +696,62 @@
       "version": 1,
       "category": "Light, Mask & Cinema",
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/prism_light_sweep.json"
+    },
+    {
+      "id": "book_page_turn",
+      "name": "Book Page Turn",
+      "kind": "transition",
+      "version": 2,
+      "category": "3D & Pro",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/book_page_turn.json"
+    },
+    {
+      "id": "stacked_card_bounce_3d",
+      "name": "Stacked Card Bounce",
+      "kind": "transition",
+      "version": 2,
+      "category": "3D & Pro",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/stacked_card_bounce_3d.json"
+    },
+    {
+      "id": "cube_face_rotation_3d",
+      "name": "Cube Face Rotation",
+      "kind": "transition",
+      "version": 2,
+      "category": "3D & Pro",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/cube_face_rotation_3d.json"
+    },
+    {
+      "id": "velocity_whip_impact",
+      "name": "Velocity Whip Impact",
+      "kind": "transition",
+      "version": 1,
+      "category": "3D & Pro",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/velocity_whip_impact.json"
+    },
+    {
+      "id": "rgb_glitch_displacement",
+      "name": "RGB Glitch Displacement",
+      "kind": "transition",
+      "version": 2,
+      "category": "3D & Pro",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/rgb_glitch_displacement.json"
+    },
+    {
+      "id": "cinematic_shutter_snap",
+      "name": "Cinematic Shutter Snap",
+      "kind": "transition",
+      "version": 2,
+      "category": "3D & Pro",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/cinematic_shutter_snap.json"
+    },
+    {
+      "id": "double_flip_collision_3d",
+      "name": "Double Flip Collision",
+      "kind": "transition",
+      "version": 2,
+      "category": "3D & Pro",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/double_flip_collision_3d.json"
     }
   ]
 }

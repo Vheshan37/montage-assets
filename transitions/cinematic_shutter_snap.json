@@ -1,0 +1,39 @@
+{
+  "id": "cinematic_shutter_snap",
+  "name": "Cinematic Shutter Snap",
+  "version": 2,
+  "durationMs": 700,
+  "opticalFlow": false,
+  "outgoingTracks": {
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.5, "value": 1.38, "curve": "easeIn" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.5, "value": 14.0, "curve": "easeIn" }
+    ],
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.52, "value": 0.0, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "scale": [
+      { "t": 0.0, "value": 0.74, "curve": "easeIn" },
+      { "t": 0.45, "value": 0.88, "curve": "easeOut" },
+      { "t": 0.78, "value": 1.04, "curve": "backOut" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 14.0, "curve": "linear" },
+      { "t": 0.5, "value": 8.0, "curve": "easeOut" },
+      { "t": 0.82, "value": 0.0, "curve": "easeOut" }
+    ],
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.45, "value": 1.0, "curve": "easeOut" },
+      { "t": 1.0, "value": 1.0, "curve": "linear" }
+    ]
+  }
+}

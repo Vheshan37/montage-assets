@@ -1,0 +1,66 @@
+{
+  "id": "stacked_card_bounce_3d",
+  "name": "Stacked Card Bounce",
+  "version": 2,
+  "durationMs": 900,
+  "opticalFlow": false,
+  "outgoingTracks": {
+    "offsetX": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.28, "value": -30.0, "curve": "easeOut" },
+      { "t": 0.65, "value": -430.0, "curve": "easeIn" },
+      { "t": 1.0, "value": -850.0, "curve": "easeIn" }
+    ],
+    "offsetY": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.28, "value": -55.0, "curve": "easeOut" },
+      { "t": 1.0, "value": -420.0, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.28, "value": 1.04, "curve": "backOut" },
+      { "t": 1.0, "value": 0.62, "curve": "easeIn" }
+    ],
+    "rotateX": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.28, "value": 0.21, "curve": "easeOut" },
+      { "t": 1.0, "value": 0.52, "curve": "easeIn" }
+    ],
+    "rotateY": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.28, "value": -0.24, "curve": "easeOut" },
+      { "t": 1.0, "value": -0.59, "curve": "easeIn" }
+    ],
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.6, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "offsetX": [
+      { "t": 0.0, "value": 520.0, "curve": "easeIn" },
+      { "t": 0.35, "value": 130.0, "curve": "easeOut" },
+      { "t": 0.72, "value": -12.0, "curve": "backOut" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "offsetY": [
+      { "t": 0.0, "value": 260.0, "curve": "easeIn" },
+      { "t": 0.35, "value": 65.0, "curve": "easeOut" },
+      { "t": 0.72, "value": -14.0, "curve": "backOut" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.66, "curve": "easeIn" },
+      { "t": 0.35, "value": 0.84, "curve": "easeOut" },
+      { "t": 0.72, "value": 1.05, "curve": "backOut" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.14, "value": 0.0, "curve": "linear" },
+      { "t": 0.42, "value": 1.0, "curve": "easeOut" },
+      { "t": 1.0, "value": 1.0, "curve": "linear" }
+    ]
+  }
+}

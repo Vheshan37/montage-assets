@@ -1,0 +1,55 @@
+{
+  "id": "double_flip_collision_3d",
+  "name": "Double Flip Collision",
+  "version": 2,
+  "durationMs": 850,
+  "opticalFlow": false,
+  "outgoingTracks": {
+    "offsetX": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.48, "value": -120.0, "curve": "easeInOut" },
+      { "t": 1.0, "value": -720.0, "curve": "easeIn" }
+    ],
+    "rotateY": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.48, "value": -0.73, "curve": "easeInOut" },
+      { "t": 1.0, "value": -1.48, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.48, "value": 0.88, "curve": "easeInOut" },
+      { "t": 1.0, "value": 0.65, "curve": "easeIn" }
+    ],
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.55, "value": 1.0, "curve": "linear" },
+      { "t": 0.95, "value": 0.0, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "offsetX": [
+      { "t": 0.0, "value": 720.0, "curve": "easeIn" },
+      { "t": 0.48, "value": 110.0, "curve": "easeOut" },
+      { "t": 0.74, "value": -16.0, "curve": "backOut" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "rotateY": [
+      { "t": 0.0, "value": 1.43, "curve": "easeIn" },
+      { "t": 0.48, "value": 0.63, "curve": "easeOut" },
+      { "t": 0.76, "value": -0.07, "curve": "backOut" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.68, "curve": "easeIn" },
+      { "t": 0.48, "value": 0.9, "curve": "easeOut" },
+      { "t": 0.76, "value": 1.05, "curve": "backOut" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.16, "value": 0.0, "curve": "linear" },
+      { "t": 0.42, "value": 1.0, "curve": "easeOut" },
+      { "t": 1.0, "value": 1.0, "curve": "linear" }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "book_page_turn",
+  "name": "Book Page Turn",
+  "version": 2,
+  "durationMs": 750,
+  "opticalFlow": false,
+  "outgoingTracks": {
+    "rotateY": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.5, "value": -1.57, "curve": "easeInOut" }
+    ],
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.99, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "linear" }
+    ]
+  },
+  "incomingTracks": {
+    "rotateY": [
+      { "t": 0.5, "value": 1.57, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.5, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 1.0, "curve": "linear" }
+    ]
+  }
+}
