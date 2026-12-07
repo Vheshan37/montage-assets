@@ -1,0 +1,40 @@
+{
+  "id": "handheld_impact_cut",
+  "name": "Handheld Impact Cut",
+  "version": 1,
+  "durationMs": 360,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.85, "value": 0.0, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 1.15, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.2, "value": 1.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.12, "curve": "linear" },
+      { "t": 0.7, "value": 0.98, "curve": "backOut" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "shakeX": [
+      { "t": 0.1, "value": 0.0, "curve": "linear" },
+      { "t": 0.3, "value": 11.0, "curve": "linear" },
+      { "t": 0.52, "value": -8.0, "curve": "linear" },
+      { "t": 0.75, "value": 4.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "shakeY": [
+      { "t": 0.1, "value": 0.0, "curve": "linear" },
+      { "t": 0.35, "value": -7.0, "curve": "linear" },
+      { "t": 0.6, "value": 5.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

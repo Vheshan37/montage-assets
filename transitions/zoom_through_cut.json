@@ -1,0 +1,35 @@
+{
+  "id": "zoom_through_cut",
+  "name": "Zoom Through",
+  "version": 1,
+  "durationMs": 460,
+  "opticalFlow": true,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.85, "value": 0.0, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 2.1, "curve": "easeIn" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": 16.0, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.22, "value": 1.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.6, "curve": "linear" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 14.0, "curve": "linear" },
+      { "t": 0.65, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

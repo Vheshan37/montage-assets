@@ -552,6 +552,54 @@
       "version": 1,
       "category": "Motion & Whip",
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/velocity_snap_cut.json"
+    },
+    {
+      "id": "punch_in_reveal",
+      "name": "Punch-In Reveal",
+      "kind": "transition",
+      "version": 1,
+      "category": "Zoom & Camera",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/punch_in_reveal.json"
+    },
+    {
+      "id": "pull_back_reveal",
+      "name": "Pull-Back Reveal",
+      "kind": "transition",
+      "version": 1,
+      "category": "Zoom & Camera",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/pull_back_reveal.json"
+    },
+    {
+      "id": "zoom_through_cut",
+      "name": "Zoom Through",
+      "kind": "transition",
+      "version": 1,
+      "category": "Zoom & Camera",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/zoom_through_cut.json"
+    },
+    {
+      "id": "spin_zoom_swap",
+      "name": "Spin Zoom Swap",
+      "kind": "transition",
+      "version": 1,
+      "category": "Zoom & Camera",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/spin_zoom_swap.json"
+    },
+    {
+      "id": "orbit_roll_cut",
+      "name": "Orbit Roll Cut",
+      "kind": "transition",
+      "version": 1,
+      "category": "Zoom & Camera",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/orbit_roll_cut.json"
+    },
+    {
+      "id": "handheld_impact_cut",
+      "name": "Handheld Impact Cut",
+      "kind": "transition",
+      "version": 1,
+      "category": "Zoom & Camera",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/handheld_impact_cut.json"
     }
   ]
 }

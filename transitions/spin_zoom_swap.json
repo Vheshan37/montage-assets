@@ -1,0 +1,43 @@
+{
+  "id": "spin_zoom_swap",
+  "name": "Spin Zoom Swap",
+  "version": 1,
+  "durationMs": 480,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.88, "value": 0.0, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 1.4, "curve": "easeIn" }
+    ],
+    "rotation": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": 40.0, "curve": "easeIn" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": 16.0, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.28, "value": 1.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.72, "curve": "linear" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "rotation": [
+      { "t": 0.0, "value": -40.0, "curve": "linear" },
+      { "t": 0.8, "value": 2.5, "curve": "backOut" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 16.0, "curve": "linear" },
+      { "t": 0.65, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}
