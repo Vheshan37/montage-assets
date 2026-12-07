@@ -1,0 +1,18 @@
+{
+  "id": "luxury_editorial_2027",
+  "name": "Luxury Editorial",
+  "version": 1,
+  "fontSize": 30,
+  "colorHex": "#FFF8E7",
+  "backgroundColorHex": "#14161D",
+  "bgOpacity": 0.85,
+  "bgBorderRadius": 12,
+  "bgBorderColorHex": "#D4AF37",
+  "bgBorderWidth": 1.2,
+  "letterSpacing": 1.6,
+  "strokeColorHex": "#000000",
+  "strokeWidth": 0.0,
+  "shadowBlur": 6.0,
+  "isBold": false,
+  "isItalic": true
+}

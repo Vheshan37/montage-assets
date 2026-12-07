@@ -1,0 +1,24 @@
+{
+  "id": "kinetic_pop_2027",
+  "name": "Kinetic Pop 2027",
+  "version": 1,
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.35, "value": 1.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.65, "curve": "linear" },
+      { "t": 0.7, "value": 1.08, "curve": "backOut" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 8.0, "curve": "linear" },
+      { "t": 0.6, "value": 0.0, "curve": "easeOut" }
+    ],
+    "offsetY": [
+      { "t": 0.0, "value": 18.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "elasticOut" }
+    ]
+  }
+}

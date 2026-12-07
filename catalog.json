@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "kinetic_pop_2027",
+      "name": "Kinetic Pop 2027",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Trending 2027",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/<YOUR_GITHUB_USER>/montage-assets@main/animations/kinetic_pop_2027.json"
+    },
+    {
+      "id": "luxury_editorial_2027",
+      "name": "Luxury Editorial",
+      "kind": "textStyle",
+      "version": 1,
+      "category": "Editorial",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/<YOUR_GITHUB_USER>/montage-assets@main/text_styles/luxury_editorial_2027.json"
+    }
+  ]
+}
