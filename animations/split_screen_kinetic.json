@@ -1,0 +1,39 @@
+{
+  "id": "split_screen_kinetic",
+  "name": "Split Screen Kinetic",
+  "version": 1,
+  "duration": 1.3,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "word",
+      "delay": 0.09,
+      "direction": "center"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.2, "value": 1.0, "curve": "easeOut" },
+      { "t": 0.86, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "offsetX": [
+      { "t": 0.0, "value": -85.0, "curve": "linear" },
+      { "t": 0.38, "value": 6.0, "curve": "backOut" },
+      { "t": 0.56, "value": 0.0, "curve": "easeOut" }
+    ],
+    "maskWipe": [
+      { "t": 0.0, "value": 0.01, "curve": "linear" },
+      { "t": 0.42, "value": 1.0, "curve": "easeInOut" },
+      { "t": 0.86, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.01, "curve": "easeIn" }
+    ],
+    "tracking": [
+      { "t": 0.0, "value": 10.0, "curve": "linear" },
+      { "t": 0.48, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

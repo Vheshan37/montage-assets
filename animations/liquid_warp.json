@@ -1,0 +1,40 @@
+{
+  "id": "liquid_warp",
+  "name": "Liquid Warp",
+  "version": 1,
+  "duration": 1.45,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "character",
+      "delay": 0.03,
+      "direction": "forward"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.2, "value": 1.0, "curve": "easeOut" },
+      { "t": 0.86, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "offsetY": [
+      { "t": 0.0, "value": 14.0, "curve": "linear" },
+      { "t": 0.25, "value": -10.0, "curve": "easeInOut" },
+      { "t": 0.45, "value": 6.0, "curve": "easeInOut" },
+      { "t": 0.65, "value": 0.0, "curve": "easeOut" }
+    ],
+    "rotation": [
+      { "t": 0.0, "value": -10.0, "curve": "linear" },
+      { "t": 0.28, "value": 8.0, "curve": "easeInOut" },
+      { "t": 0.5, "value": -3.0, "curve": "easeInOut" },
+      { "t": 0.68, "value": 0.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 7.0, "curve": "linear" },
+      { "t": 0.42, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

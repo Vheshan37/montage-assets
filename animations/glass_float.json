@@ -1,0 +1,46 @@
+{
+  "id": "glass_float",
+  "name": "Glass Float",
+  "version": 1,
+  "duration": 1.7,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "none",
+      "delay": 0.0,
+      "direction": "forward"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.32, "value": 0.94, "curve": "easeInOut" },
+      { "t": 0.84, "value": 0.94, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeInOut" }
+    ],
+    "offsetY": [
+      { "t": 0.0, "value": 18.0, "curve": "linear" },
+      { "t": 0.48, "value": -2.0, "curve": "easeInOut" },
+      { "t": 0.84, "value": 2.0, "curve": "easeInOut" },
+      { "t": 1.0, "value": -10.0, "curve": "easeIn" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 8.0, "curve": "linear" },
+      { "t": 0.36, "value": 0.0, "curve": "easeOut" },
+      { "t": 0.86, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": 6.0, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.95, "curve": "linear" },
+      { "t": 0.45, "value": 1.02, "curve": "easeInOut" },
+      { "t": 0.85, "value": 1.0, "curve": "easeInOut" }
+    ],
+    "glowIntensity": [
+      { "t": 0.15, "value": 0.0, "curve": "linear" },
+      { "t": 0.45, "value": 0.55, "curve": "easeInOut" },
+      { "t": 0.8, "value": 0.2, "curve": "easeOut" }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "three_d_flip",
+  "name": "3D Flip",
+  "version": 1,
+  "duration": 1.3,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "word",
+      "delay": 0.07,
+      "direction": "forward"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.2, "value": 1.0, "curve": "easeOut" },
+      { "t": 0.86, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "rotateX": [
+      { "t": 0.0, "value": 1.45, "curve": "linear" },
+      { "t": 0.42, "value": -0.14, "curve": "backOut" },
+      { "t": 0.6, "value": 0.0, "curve": "easeOut" },
+      { "t": 0.86, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": -1.2, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.84, "curve": "linear" },
+      { "t": 0.42, "value": 1.04, "curve": "backOut" },
+      { "t": 0.6, "value": 1.0, "curve": "easeOut" }
+    ]
+  }
+}

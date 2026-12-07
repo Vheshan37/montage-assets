@@ -194,6 +194,62 @@
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/neon_pulse.json"
     },
     {
+      "id": "chrome_impact",
+      "name": "Chrome Impact",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "3D & Materials",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/chrome_impact.json"
+    },
+    {
+      "id": "liquid_metal",
+      "name": "Liquid Metal",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "3D & Materials",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/liquid_metal.json"
+    },
+    {
+      "id": "three_d_flip",
+      "name": "3D Flip",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "3D & Materials",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/three_d_flip.json"
+    },
+    {
+      "id": "extrude_reveal",
+      "name": "Extrude Reveal",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "3D & Materials",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/extrude_reveal.json"
+    },
+    {
+      "id": "glass_float",
+      "name": "Glass Float",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "3D & Materials",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/glass_float.json"
+    },
+    {
+      "id": "liquid_warp",
+      "name": "Liquid Warp",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Experimental",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/liquid_warp.json"
+    },
+    {
+      "id": "split_screen_kinetic",
+      "name": "Split Screen Kinetic",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Experimental",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/split_screen_kinetic.json"
+    },
+    {
       "id": "luxury_editorial_2027",
       "name": "Luxury Editorial",
       "kind": "textStyle",
