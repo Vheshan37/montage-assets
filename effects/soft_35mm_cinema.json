@@ -1,0 +1,22 @@
+{
+  "id": "soft_35mm_cinema",
+  "name": "Soft 35mm Cinema",
+  "version": 1,
+  "type": "colorFilter",
+  "colorMatrix": [
+    0.96, 0.04, 0.02, 0.0, 10.0,
+    0.02, 0.95, 0.02, 0.0, 8.0,
+    0.0, 0.03, 0.92, 0.0, 10.0,
+    0.0, 0.0, 0.0, 1.0, 0.0
+  ],
+  "effectParams": {
+    "rgbSplitPx": 0.0,
+    "glowIntensity": 0.18,
+    "vignette": 0.25,
+    "grain": 0.22,
+    "scanlines": 0.0,
+    "shakeAmplitude": 0.0,
+    "pulseSpeed": 0.0,
+    "halation": 0.34
+  }
+}

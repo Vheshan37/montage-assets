@@ -1,0 +1,21 @@
+{
+  "id": "noir_contrast",
+  "name": "Noir Contrast",
+  "version": 1,
+  "type": "colorFilter",
+  "colorMatrix": [
+    0.42, 0.82, 0.11, 0.0, -28.0,
+    0.42, 0.82, 0.11, 0.0, -28.0,
+    0.42, 0.82, 0.11, 0.0, -28.0,
+    0.0, 0.0, 0.0, 1.0, 0.0
+  ],
+  "effectParams": {
+    "rgbSplitPx": 0.0,
+    "glowIntensity": 0.0,
+    "vignette": 0.48,
+    "grain": 0.28,
+    "scanlines": 0.0,
+    "shakeAmplitude": 0.0,
+    "pulseSpeed": 0.0
+  }
+}

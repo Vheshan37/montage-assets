@@ -1,0 +1,22 @@
+{
+  "id": "warm_skin_film",
+  "name": "Warm Skin Film",
+  "version": 1,
+  "type": "colorFilter",
+  "colorMatrix": [
+    1.12, 0.05, -0.04, 0.0, 8.0,
+    0.02, 1.04, 0.0, 0.0, 4.0,
+    -0.04, -0.02, 0.94, 0.0, -4.0,
+    0.0, 0.0, 0.0, 1.0, 0.0
+  ],
+  "effectParams": {
+    "rgbSplitPx": 0.0,
+    "glowIntensity": 0.14,
+    "vignette": 0.16,
+    "grain": 0.08,
+    "scanlines": 0.0,
+    "shakeAmplitude": 0.0,
+    "pulseSpeed": 0.0,
+    "halation": 0.15
+  }
+}

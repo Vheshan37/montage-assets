@@ -328,6 +328,54 @@
       "version": 1,
       "category": "Viral & Beat-Sync",
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/flash_cut_strobe.json"
+    },
+    {
+      "id": "teal_amber_film",
+      "name": "Teal & Amber Film",
+      "kind": "colorFilter",
+      "version": 1,
+      "category": "Cinematic & Film",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/teal_amber_film.json"
+    },
+    {
+      "id": "soft_35mm_cinema",
+      "name": "Soft 35mm Cinema",
+      "kind": "colorFilter",
+      "version": 1,
+      "category": "Cinematic & Film",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/soft_35mm_cinema.json"
+    },
+    {
+      "id": "noir_contrast",
+      "name": "Noir Contrast",
+      "kind": "colorFilter",
+      "version": 1,
+      "category": "Cinematic & Film",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/noir_contrast.json"
+    },
+    {
+      "id": "warm_skin_film",
+      "name": "Warm Skin Film",
+      "kind": "colorFilter",
+      "version": 1,
+      "category": "Cinematic & Film",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/warm_skin_film.json"
+    },
+    {
+      "id": "slow_dolly_push",
+      "name": "Slow Dolly Push",
+      "kind": "videoAnimation",
+      "version": 1,
+      "category": "Cinematic & Film",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/video_animations/slow_dolly_push.json"
+    },
+    {
+      "id": "cinematic_dissolve",
+      "name": "Cinematic Dissolve",
+      "kind": "transition",
+      "version": 1,
+      "category": "Cinematic & Film",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/cinematic_dissolve.json"
     }
   ]
 }
