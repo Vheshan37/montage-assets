@@ -1,0 +1,38 @@
+{
+  "id": "data_stream",
+  "name": "Data Stream",
+  "version": 1,
+  "duration": 1.35,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "character",
+      "delay": 0.03,
+      "direction": "forward"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.22, "value": 1.0, "curve": "easeOut" },
+      { "t": 0.86, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "offsetX": [
+      { "t": 0.0, "value": 55.0, "curve": "linear" },
+      { "t": 0.42, "value": 0.0, "curve": "easeOut" },
+      { "t": 0.86, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": -30.0, "curve": "easeIn" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 8.0, "curve": "linear" },
+      { "t": 0.35, "value": 0.0, "curve": "easeOut" }
+    ],
+    "glowIntensity": [
+      { "t": 0.0, "value": 0.7, "curve": "linear" },
+      { "t": 0.48, "value": 0.15, "curve": "easeOut" }
+    ]
+  }
+}

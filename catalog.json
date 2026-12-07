@@ -146,6 +146,54 @@
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/brutalist_slam.json"
     },
     {
+      "id": "cyber_decode",
+      "name": "Cyber Decode",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Digital & Glitch",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/cyber_decode.json"
+    },
+    {
+      "id": "rgb_split",
+      "name": "RGB Split",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Digital & Glitch",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/rgb_split.json"
+    },
+    {
+      "id": "hologram_flicker",
+      "name": "Hologram Flicker",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Digital & Glitch",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/hologram_flicker.json"
+    },
+    {
+      "id": "digital_scan",
+      "name": "Digital Scan",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Digital & Glitch",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/digital_scan.json"
+    },
+    {
+      "id": "data_stream",
+      "name": "Data Stream",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Digital & Glitch",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/data_stream.json"
+    },
+    {
+      "id": "neon_pulse",
+      "name": "Neon Pulse",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Digital & Glitch",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/neon_pulse.json"
+    },
+    {
       "id": "luxury_editorial_2027",
       "name": "Luxury Editorial",
       "kind": "textStyle",

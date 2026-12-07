@@ -1,0 +1,37 @@
+{
+  "id": "neon_pulse",
+  "name": "Neon Pulse",
+  "version": 1,
+  "duration": 1.6,
+  "loop": true,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "none",
+      "delay": 0.0,
+      "direction": "forward"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.15, "curve": "linear" },
+      { "t": 0.08, "value": 0.95, "curve": "linear" },
+      { "t": 0.14, "value": 0.25, "curve": "linear" },
+      { "t": 0.22, "value": 1.0, "curve": "easeOut" },
+      { "t": 1.0, "value": 1.0, "curve": "linear" }
+    ],
+    "glowIntensity": [
+      { "t": 0.0, "value": 0.1, "curve": "linear" },
+      { "t": 0.22, "value": 1.0, "curve": "easeOut" },
+      { "t": 0.48, "value": 0.5, "curve": "easeInOut" },
+      { "t": 0.74, "value": 1.0, "curve": "easeInOut" },
+      { "t": 1.0, "value": 0.55, "curve": "easeInOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.96, "curve": "linear" },
+      { "t": 0.22, "value": 1.02, "curve": "easeOut" },
+      { "t": 0.6, "value": 1.0, "curve": "easeInOut" }
+    ]
+  }
+}

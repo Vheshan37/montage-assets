@@ -1,0 +1,43 @@
+{
+  "id": "rgb_split",
+  "name": "RGB Split",
+  "version": 1,
+  "duration": 1.15,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "none",
+      "delay": 0.0,
+      "direction": "forward"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.1, "value": 1.0, "curve": "easeOut" },
+      { "t": 0.86, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 9.0, "curve": "linear" },
+      { "t": 0.12, "value": -6.0, "curve": "linear" },
+      { "t": 0.22, "value": 4.0, "curve": "linear" },
+      { "t": 0.32, "value": 0.0, "curve": "easeOut" },
+      { "t": 0.82, "value": 0.0, "curve": "linear" },
+      { "t": 0.92, "value": 7.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "shakeX": [
+      { "t": 0.0, "value": 6.0, "curve": "linear" },
+      { "t": 0.12, "value": -5.0, "curve": "linear" },
+      { "t": 0.24, "value": 2.5, "curve": "linear" },
+      { "t": 0.32, "value": 0.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.08, "curve": "linear" },
+      { "t": 0.26, "value": 1.0, "curve": "easeOut" }
+    ]
+  }
+}
