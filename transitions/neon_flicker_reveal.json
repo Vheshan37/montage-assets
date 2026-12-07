@@ -1,0 +1,32 @@
+{
+  "id": "neon_flicker_reveal",
+  "name": "Neon Flicker Reveal",
+  "version": 1,
+  "durationMs": 460,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.45, "value": 0.3, "curve": "linear" },
+      { "t": 0.7, "value": 0.65, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "glowIntensity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.8, "value": 0.85, "curve": "easeOut" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.2, "value": 0.85, "curve": "linear" },
+      { "t": 0.38, "value": 0.25, "curve": "linear" },
+      { "t": 0.6, "value": 0.95, "curve": "linear" },
+      { "t": 0.85, "value": 1.0, "curve": "easeOut" }
+    ],
+    "glowIntensity": [
+      { "t": 0.0, "value": 0.9, "curve": "linear" },
+      { "t": 0.6, "value": 0.6, "curve": "easeOut" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

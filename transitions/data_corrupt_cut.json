@@ -1,0 +1,43 @@
+{
+  "id": "data_corrupt_cut",
+  "name": "Data Corrupt Cut",
+  "version": 1,
+  "durationMs": 420,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.88, "value": 0.0, "curve": "easeIn" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.65, "value": 15.0, "curve": "linear" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.9, "value": 11.0, "curve": "easeIn" }
+    ],
+    "shakeX": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.4, "value": -14.0, "curve": "linear" },
+      { "t": 0.8, "value": 12.0, "curve": "linear" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.25, "value": 1.0, "curve": "easeOut" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 14.0, "curve": "linear" },
+      { "t": 0.7, "value": 0.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 11.0, "curve": "linear" },
+      { "t": 0.65, "value": 0.0, "curve": "easeOut" }
+    ],
+    "glowIntensity": [
+      { "t": 0.0, "value": 0.8, "curve": "linear" },
+      { "t": 0.7, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

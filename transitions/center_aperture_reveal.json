@@ -1,0 +1,35 @@
+{
+  "id": "center_aperture_reveal",
+  "name": "Center Aperture Reveal",
+  "version": 1,
+  "durationMs": 500,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.88, "value": 0.0, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.85, "curve": "easeIn" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": 6.0, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.35, "value": 1.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.45, "curve": "linear" },
+      { "t": 0.8, "value": 1.02, "curve": "backOut" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 6.0, "curve": "linear" },
+      { "t": 0.65, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

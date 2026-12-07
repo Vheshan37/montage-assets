@@ -600,6 +600,102 @@
       "version": 1,
       "category": "Zoom & Camera",
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/handheld_impact_cut.json"
+    },
+    {
+      "id": "rgb_glitch_burst",
+      "name": "RGB Glitch Burst",
+      "kind": "transition",
+      "version": 1,
+      "category": "Glitch & Digital",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/rgb_glitch_burst.json"
+    },
+    {
+      "id": "digital_signal_break",
+      "name": "Digital Signal Break",
+      "kind": "transition",
+      "version": 1,
+      "category": "Glitch & Digital",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/digital_signal_break.json"
+    },
+    {
+      "id": "pixel_jitter_swap",
+      "name": "Pixel Jitter Swap",
+      "kind": "transition",
+      "version": 1,
+      "category": "Glitch & Digital",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/pixel_jitter_swap.json"
+    },
+    {
+      "id": "cyber_scan_wipe",
+      "name": "Cyber Scan Wipe",
+      "kind": "transition",
+      "version": 1,
+      "category": "Glitch & Digital",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/cyber_scan_wipe.json"
+    },
+    {
+      "id": "data_corrupt_cut",
+      "name": "Data Corrupt Cut",
+      "kind": "transition",
+      "version": 1,
+      "category": "Glitch & Digital",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/data_corrupt_cut.json"
+    },
+    {
+      "id": "neon_flicker_reveal",
+      "name": "Neon Flicker Reveal",
+      "kind": "transition",
+      "version": 1,
+      "category": "Glitch & Digital",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/neon_flicker_reveal.json"
+    },
+    {
+      "id": "cinematic_crossfade",
+      "name": "Cinematic Crossfade",
+      "kind": "transition",
+      "version": 1,
+      "category": "Light, Mask & Cinema",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/cinematic_crossfade.json"
+    },
+    {
+      "id": "flash_frame_reveal",
+      "name": "Flash Frame Reveal",
+      "kind": "transition",
+      "version": 1,
+      "category": "Light, Mask & Cinema",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/flash_frame_reveal.json"
+    },
+    {
+      "id": "luma_style_mask_reveal",
+      "name": "Luma-Style Mask Reveal",
+      "kind": "transition",
+      "version": 1,
+      "category": "Light, Mask & Cinema",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/luma_style_mask_reveal.json"
+    },
+    {
+      "id": "center_aperture_reveal",
+      "name": "Center Aperture Reveal",
+      "kind": "transition",
+      "version": 1,
+      "category": "Light, Mask & Cinema",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/center_aperture_reveal.json"
+    },
+    {
+      "id": "film_burn_reveal",
+      "name": "Film Burn Reveal",
+      "kind": "transition",
+      "version": 1,
+      "category": "Light, Mask & Cinema",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/film_burn_reveal.json"
+    },
+    {
+      "id": "prism_light_sweep",
+      "name": "Prism Light Sweep",
+      "kind": "transition",
+      "version": 1,
+      "category": "Light, Mask & Cinema",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/prism_light_sweep.json"
     }
   ]
 }

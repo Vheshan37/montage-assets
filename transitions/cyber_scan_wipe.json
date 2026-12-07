@@ -1,0 +1,31 @@
+{
+  "id": "cyber_scan_wipe",
+  "name": "Cyber Scan Wipe",
+  "version": 1,
+  "durationMs": 480,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.85, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" }
+    ],
+    "maskWipe": [
+      { "t": 0.0, "value": 0.01, "curve": "linear" },
+      { "t": 1.0, "value": 1.0, "curve": "easeInOut" }
+    ],
+    "glowIntensity": [
+      { "t": 0.0, "value": 0.75, "curve": "linear" },
+      { "t": 0.7, "value": 0.35, "curve": "easeOut" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 5.0, "curve": "linear" },
+      { "t": 0.85, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

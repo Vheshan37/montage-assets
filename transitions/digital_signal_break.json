@@ -1,0 +1,41 @@
+{
+  "id": "digital_signal_break",
+  "name": "Digital Signal Break",
+  "version": 1,
+  "durationMs": 400,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.35, "value": 0.3, "curve": "linear" },
+      { "t": 0.65, "value": 0.85, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "shakeX": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.3, "value": 16.0, "curve": "linear" },
+      { "t": 0.6, "value": -18.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "linear" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.5, "value": 10.0, "curve": "linear" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.25, "value": 0.9, "curve": "linear" },
+      { "t": 0.45, "value": 0.4, "curve": "linear" },
+      { "t": 0.7, "value": 1.0, "curve": "easeOut" }
+    ],
+    "shakeY": [
+      { "t": 0.0, "value": -10.0, "curve": "linear" },
+      { "t": 0.4, "value": 8.0, "curve": "linear" },
+      { "t": 0.8, "value": 0.0, "curve": "easeOut" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 10.0, "curve": "linear" },
+      { "t": 0.75, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}
