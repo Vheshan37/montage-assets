@@ -1,0 +1,22 @@
+{
+  "id": "faded_film_print",
+  "name": "Faded Film Print",
+  "version": 1,
+  "type": "colorFilter",
+  "colorMatrix": [
+    0.88, 0.06, 0.04, 0.0, 18.0,
+    0.04, 0.88, 0.05, 0.0, 16.0,
+    0.03, 0.06, 0.86, 0.0, 20.0,
+    0.0, 0.0, 0.0, 1.0, 0.0
+  ],
+  "effectParams": {
+    "rgbSplitPx": 0.0,
+    "glowIntensity": 0.1,
+    "vignette": 0.22,
+    "grain": 0.24,
+    "scanlines": 0.0,
+    "shakeAmplitude": 0.0,
+    "pulseSpeed": 0.0,
+    "dust": 0.14
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "super8_summer",
+  "name": "Super 8 Summer",
+  "version": 1,
+  "type": "colorFilter",
+  "colorMatrix": [
+    1.16, 0.08, -0.05, 0.0, 10.0,
+    0.04, 1.06, -0.02, 0.0, 6.0,
+    -0.06, 0.0, 0.86, 0.0, -4.0,
+    0.0, 0.0, 0.0, 1.0, 0.0
+  ],
+  "effectParams": {
+    "rgbSplitPx": 0.8,
+    "glowIntensity": 0.16,
+    "vignette": 0.32,
+    "grain": 0.34,
+    "scanlines": 0.0,
+    "shakeAmplitude": 0.6,
+    "pulseSpeed": 0.5,
+    "halation": 0.36,
+    "scratches": 0.28,
+    "dust": 0.26
+  }
+}

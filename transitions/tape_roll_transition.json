@@ -1,0 +1,43 @@
+{
+  "id": "tape_roll_transition",
+  "name": "Tape Roll Transition",
+  "version": 1,
+  "durationMs": 520,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.85, "value": 0.4, "curve": "easeIn" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "offsetY": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": -220.0, "curve": "easeIn" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": 10.0, "curve": "easeIn" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.8, "value": 6.0, "curve": "linear" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.25, "value": 1.0, "curve": "easeOut" }
+    ],
+    "offsetY": [
+      { "t": 0.0, "value": 220.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 10.0, "curve": "linear" },
+      { "t": 0.7, "value": 0.0, "curve": "easeOut" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 6.0, "curve": "linear" },
+      { "t": 0.75, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

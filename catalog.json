@@ -259,11 +259,11 @@
     },
     {
       "id": "whip_zoom_2027",
-      "name": "Whip Zoom In",
-      "kind": "videoAnimation",
+      "name": "Whip Zoom",
+      "kind": "transition",
       "version": 1,
-      "category": "Motion",
-      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/video_animations/whip_zoom_2027.json"
+      "category": "Dynamic Transitions",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/whip_zoom_2027.json"
     },
     {
       "id": "hyper_whip_pan_2027",
@@ -416,6 +416,94 @@
       "version": 1,
       "category": "Digital & Glitch",
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/data_mosh_flash.json"
+    },
+    {
+      "id": "super8_summer",
+      "name": "Super 8 Summer",
+      "kind": "colorFilter",
+      "version": 1,
+      "category": "Retro & Analog",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/super8_summer.json"
+    },
+    {
+      "id": "faded_film_print",
+      "name": "Faded Film Print",
+      "kind": "colorFilter",
+      "version": 1,
+      "category": "Retro & Analog",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/faded_film_print.json"
+    },
+    {
+      "id": "vhs_home_video",
+      "name": "VHS Home Video",
+      "kind": "videoEffect",
+      "version": 1,
+      "category": "Retro & Analog",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/vhs_home_video.json"
+    },
+    {
+      "id": "instant_polaroid_flash",
+      "name": "Instant Polaroid Flash",
+      "kind": "videoEffect",
+      "version": 1,
+      "category": "Retro & Analog",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/instant_polaroid_flash.json"
+    },
+    {
+      "id": "handycam_zoom",
+      "name": "Handycam Zoom",
+      "kind": "videoAnimation",
+      "version": 1,
+      "category": "Retro & Analog",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/video_animations/handycam_zoom.json"
+    },
+    {
+      "id": "tape_roll_transition",
+      "name": "Tape Roll Transition",
+      "kind": "transition",
+      "version": 1,
+      "category": "Retro & Analog",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/tape_roll_transition.json"
+    },
+    {
+      "id": "spin_blur_swap",
+      "name": "Spin Blur Swap",
+      "kind": "transition",
+      "version": 1,
+      "category": "Dynamic Transitions",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/spin_blur_swap.json"
+    },
+    {
+      "id": "directional_swipe",
+      "name": "Directional Swipe",
+      "kind": "transition",
+      "version": 1,
+      "category": "Dynamic Transitions",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/directional_swipe.json"
+    },
+    {
+      "id": "mask_wipe_reveal",
+      "name": "Mask Wipe Reveal",
+      "kind": "transition",
+      "version": 1,
+      "category": "Dynamic Transitions",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/mask_wipe_reveal.json"
+    },
+    {
+      "id": "match_zoom_cut",
+      "name": "Match Zoom Cut",
+      "kind": "transition",
+      "version": 1,
+      "category": "Dynamic Transitions",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/match_zoom_cut.json"
+    },
+    {
+      "id": "impact_push_transition",
+      "name": "Impact Push Transition",
+      "kind": "transition",
+      "version": 1,
+      "category": "Dynamic Transitions",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/impact_push_transition.json"
     }
   ]
 }

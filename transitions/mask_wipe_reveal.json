@@ -1,0 +1,26 @@
+{
+  "id": "mask_wipe_reveal",
+  "name": "Mask Wipe Reveal",
+  "version": 1,
+  "durationMs": 550,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.85, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" }
+    ],
+    "maskWipe": [
+      { "t": 0.0, "value": 0.01, "curve": "linear" },
+      { "t": 1.0, "value": 1.0, "curve": "easeInOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.04, "curve": "linear" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ]
+  }
+}

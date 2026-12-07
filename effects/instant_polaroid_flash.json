@@ -1,0 +1,23 @@
+{
+  "id": "instant_polaroid_flash",
+  "name": "Instant Polaroid Flash",
+  "version": 1,
+  "type": "videoEffect",
+  "colorMatrix": [
+    1.14, 0.04, -0.02, 0.0, 12.0,
+    0.02, 1.1, 0.04, 0.0, 10.0,
+    -0.02, 0.04, 1.04, 0.0, 10.0,
+    0.0, 0.0, 0.0, 1.0, 0.0
+  ],
+  "effectParams": {
+    "rgbSplitPx": 0.5,
+    "glowIntensity": 0.45,
+    "vignette": 0.32,
+    "grain": 0.2,
+    "scanlines": 0.0,
+    "shakeAmplitude": 0.0,
+    "pulseSpeed": 0.9,
+    "halation": 0.25,
+    "dust": 0.15
+  }
+}

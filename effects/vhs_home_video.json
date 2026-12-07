@@ -1,0 +1,22 @@
+{
+  "id": "vhs_home_video",
+  "name": "VHS Home Video",
+  "version": 1,
+  "type": "videoEffect",
+  "colorMatrix": [
+    1.04, 0.04, 0.02, 0.0, 6.0,
+    0.02, 1.0, 0.04, 0.0, 4.0,
+    0.02, 0.06, 1.08, 0.0, 8.0,
+    0.0, 0.0, 0.0, 1.0, 0.0
+  ],
+  "effectParams": {
+    "rgbSplitPx": 3.2,
+    "glowIntensity": 0.14,
+    "vignette": 0.34,
+    "grain": 0.36,
+    "scanlines": 0.45,
+    "shakeAmplitude": 0.9,
+    "pulseSpeed": 1.1,
+    "scratches": 0.18
+  }
+}

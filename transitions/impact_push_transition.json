@@ -1,0 +1,41 @@
+{
+  "id": "impact_push_transition",
+  "name": "Impact Push Transition",
+  "version": 1,
+  "durationMs": 420,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.9, "value": 0.0, "curve": "easeIn" }
+    ],
+    "offsetX": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": -260.0, "curve": "easeIn" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": 9.0, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.25, "value": 1.0, "curve": "easeOut" }
+    ],
+    "offsetX": [
+      { "t": 0.0, "value": 260.0, "curve": "linear" },
+      { "t": 0.65, "value": -10.0, "curve": "backOut" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "shakeX": [
+      { "t": 0.55, "value": 0.0, "curve": "linear" },
+      { "t": 0.68, "value": 8.0, "curve": "linear" },
+      { "t": 0.82, "value": -4.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 9.0, "curve": "linear" },
+      { "t": 0.55, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}
