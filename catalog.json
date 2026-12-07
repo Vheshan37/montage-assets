@@ -10,6 +10,46 @@
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/kinetic_pop_2027.json"
     },
     {
+      "id": "caption_punch_pro",
+      "name": "Caption Punch Pro",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Kinetic",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/caption_punch_pro.json"
+    },
+    {
+      "id": "viral_bounce",
+      "name": "Viral Bounce",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Trending 2027",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/viral_bounce.json"
+    },
+    {
+      "id": "cinematic_title_rise",
+      "name": "Cinematic Title Rise",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Cinematic",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/cinematic_title_rise.json"
+    },
+    {
+      "id": "typewriter_pro",
+      "name": "Typewriter Pro",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Typography",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/typewriter_pro.json"
+    },
+    {
+      "id": "minimal_stagger",
+      "name": "Minimal Stagger",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Minimal",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/minimal_stagger.json"
+    },
+    {
       "id": "luxury_editorial_2027",
       "name": "Luxury Editorial",
       "kind": "textStyle",
