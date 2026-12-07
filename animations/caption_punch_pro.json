@@ -1,0 +1,57 @@
+{
+  "id": "caption_punch_pro",
+  "name": "Caption Punch Pro",
+  "version": 1,
+  "duration": 1.2,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "word",
+      "delay": 0.075,
+      "direction": "forward"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.16, "value": 1.0, "curve": "easeOut" },
+      { "t": 0.85, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.4, "curve": "linear" },
+      { "t": 0.22, "value": 1.2, "curve": "backOut" },
+      { "t": 0.4, "value": 1.0, "curve": "easeOut" },
+      { "t": 1.0, "value": 0.9, "curve": "easeIn" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 12.0, "curve": "linear" },
+      { "t": 0.22, "value": 0.0, "curve": "easeOut" }
+    ],
+    "offsetY": [
+      { "t": 0.0, "value": 24.0, "curve": "linear" },
+      { "t": 0.28, "value": 0.0, "curve": "elasticOut" }
+    ],
+    "rotation": [
+      { "t": 0.0, "value": -8.0, "curve": "linear" },
+      { "t": 0.3, "value": 0.0, "curve": "backOut" }
+    ],
+    "tracking": [
+      { "t": 0.0, "value": 10.0, "curve": "linear" },
+      { "t": 0.35, "value": 0.0, "curve": "easeOut" }
+    ],
+    "glowIntensity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.22, "value": 0.9, "curve": "easeOut" },
+      { "t": 0.6, "value": 0.0, "curve": "easeOut" }
+    ],
+    "shakeX": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.22, "value": 6.0, "curve": "linear" },
+      { "t": 0.27, "value": -4.0, "curve": "linear" },
+      { "t": 0.32, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

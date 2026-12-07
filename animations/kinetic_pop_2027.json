@@ -2,23 +2,42 @@
   "id": "kinetic_pop_2027",
   "name": "Kinetic Pop 2027",
   "version": 1,
+  "duration": 1.0,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "character",
+      "delay": 0.035,
+      "direction": "forward"
+    }
+  },
   "tracks": {
     "opacity": [
       { "t": 0.0, "value": 0.0, "curve": "linear" },
-      { "t": 0.35, "value": 1.0, "curve": "easeOut" }
+      { "t": 0.15, "value": 1.0, "curve": "easeOut" },
+      { "t": 1.0, "value": 1.0, "curve": "linear" }
     ],
     "scale": [
-      { "t": 0.0, "value": 0.65, "curve": "linear" },
-      { "t": 0.7, "value": 1.08, "curve": "backOut" },
-      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
-    ],
-    "blurSigma": [
-      { "t": 0.0, "value": 8.0, "curve": "linear" },
-      { "t": 0.6, "value": 0.0, "curve": "easeOut" }
+      { "t": 0.0, "value": 0.3, "curve": "linear" },
+      { "t": 0.22, "value": 1.22, "curve": "backOut" },
+      { "t": 0.38, "value": 0.96, "curve": "easeOut" },
+      { "t": 0.52, "value": 1.0, "curve": "bounceOut" }
     ],
     "offsetY": [
-      { "t": 0.0, "value": 18.0, "curve": "linear" },
-      { "t": 1.0, "value": 0.0, "curve": "elasticOut" }
+      { "t": 0.0, "value": 30.0, "curve": "linear" },
+      { "t": 0.3, "value": -4.0, "curve": "easeOut" },
+      { "t": 0.5, "value": 0.0, "curve": "bounceOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 10.0, "curve": "linear" },
+      { "t": 0.25, "value": 0.0, "curve": "easeOut" }
+    ],
+    "glowIntensity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.2, "value": 0.8, "curve": "easeOut" },
+      { "t": 0.55, "value": 0.0, "curve": "easeOut" }
     ]
   }
 }

@@ -1,0 +1,35 @@
+{
+  "id": "typewriter_pro",
+  "name": "Typewriter Pro",
+  "version": 1,
+  "duration": 2.0,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "character",
+      "delay": 0.045,
+      "direction": "forward"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.05, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 1.0, "curve": "linear" }
+    ],
+    "maskWipe": [
+      { "t": 0.0, "value": 0.01, "curve": "linear" },
+      { "t": 0.9, "value": 1.0, "curve": "linear" }
+    ],
+    "tracking": [
+      { "t": 0.0, "value": 2.0, "curve": "linear" },
+      { "t": 0.25, "value": 0.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 2.0, "curve": "linear" },
+      { "t": 0.15, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}
