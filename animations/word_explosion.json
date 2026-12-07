@@ -1,0 +1,48 @@
+{
+  "id": "word_explosion",
+  "name": "Word Explosion",
+  "version": 1,
+  "duration": 1.25,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "word",
+      "delay": 0.06,
+      "direction": "center"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.2, "value": 1.0, "curve": "easeOut" },
+      { "t": 0.85, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.25, "curve": "linear" },
+      { "t": 0.34, "value": 1.18, "curve": "backOut" },
+      { "t": 0.55, "value": 1.0, "curve": "easeOut" },
+      { "t": 1.0, "value": 0.88, "curve": "easeIn" }
+    ],
+    "offsetY": [
+      { "t": 0.0, "value": 28.0, "curve": "linear" },
+      { "t": 0.36, "value": -6.0, "curve": "backOut" },
+      { "t": 0.58, "value": 0.0, "curve": "easeOut" }
+    ],
+    "rotation": [
+      { "t": 0.0, "value": -10.0, "curve": "linear" },
+      { "t": 0.38, "value": 2.0, "curve": "backOut" },
+      { "t": 0.6, "value": 0.0, "curve": "easeOut" }
+    ],
+    "tracking": [
+      { "t": 0.0, "value": 16.0, "curve": "linear" },
+      { "t": 0.48, "value": 0.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 10.0, "curve": "linear" },
+      { "t": 0.28, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

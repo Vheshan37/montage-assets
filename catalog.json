@@ -50,6 +50,54 @@
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/minimal_stagger.json"
     },
     {
+      "id": "beat_drop_impact",
+      "name": "Beat Drop Impact",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Viral & Social",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/beat_drop_impact.json"
+    },
+    {
+      "id": "word_explosion",
+      "name": "Word Explosion",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Viral & Social",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/word_explosion.json"
+    },
+    {
+      "id": "gravity_drop",
+      "name": "Gravity Drop",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Experimental",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/gravity_drop.json"
+    },
+    {
+      "id": "magnetic_words",
+      "name": "Magnetic Words",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Experimental",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/magnetic_words.json"
+    },
+    {
+      "id": "type_explosion",
+      "name": "Type Explosion",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Experimental",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/type_explosion.json"
+    },
+    {
+      "id": "elastic_morph",
+      "name": "Elastic Morph",
+      "kind": "textAnimation",
+      "version": 1,
+      "category": "Experimental",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/animations/elastic_morph.json"
+    },
+    {
       "id": "luxury_editorial_2027",
       "name": "Luxury Editorial",
       "kind": "textStyle",

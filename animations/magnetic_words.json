@@ -1,0 +1,43 @@
+{
+  "id": "magnetic_words",
+  "name": "Magnetic Words",
+  "version": 1,
+  "duration": 1.2,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "word",
+      "delay": 0.08,
+      "direction": "center"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.25, "value": 1.0, "curve": "easeOut" },
+      { "t": 0.86, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "offsetX": [
+      { "t": 0.0, "value": -65.0, "curve": "linear" },
+      { "t": 0.48, "value": 6.0, "curve": "backOut" },
+      { "t": 0.65, "value": 0.0, "curve": "easeOut" }
+    ],
+    "tracking": [
+      { "t": 0.0, "value": 22.0, "curve": "linear" },
+      { "t": 0.5, "value": -1.5, "curve": "easeInOut" },
+      { "t": 0.68, "value": 0.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.78, "curve": "linear" },
+      { "t": 0.48, "value": 1.06, "curve": "backOut" },
+      { "t": 0.66, "value": 1.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 6.0, "curve": "linear" },
+      { "t": 0.4, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

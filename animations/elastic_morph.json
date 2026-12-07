@@ -1,0 +1,40 @@
+{
+  "id": "elastic_morph",
+  "name": "Elastic Morph",
+  "version": 1,
+  "duration": 1.25,
+  "loop": false,
+  "composition": {
+    "anchor": "center",
+    "transformOrigin": "center",
+    "stagger": {
+      "mode": "character",
+      "delay": 0.035,
+      "direction": "forward"
+    }
+  },
+  "tracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.18, "value": 1.0, "curve": "easeOut" },
+      { "t": 0.86, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 0.45, "curve": "linear" },
+      { "t": 0.36, "value": 1.24, "curve": "elasticOut" },
+      { "t": 0.56, "value": 0.92, "curve": "easeInOut" },
+      { "t": 0.72, "value": 1.0, "curve": "elasticOut" }
+    ],
+    "tracking": [
+      { "t": 0.0, "value": -6.0, "curve": "linear" },
+      { "t": 0.38, "value": 8.0, "curve": "easeOut" },
+      { "t": 0.68, "value": 0.0, "curve": "elasticOut" }
+    ],
+    "rotation": [
+      { "t": 0.0, "value": 8.0, "curve": "linear" },
+      { "t": 0.42, "value": -3.0, "curve": "easeOut" },
+      { "t": 0.68, "value": 0.0, "curve": "elasticOut" }
+    ]
+  }
+}
