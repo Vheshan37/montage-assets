@@ -1,0 +1,36 @@
+{
+  "id": "whip_pan_left",
+  "name": "Whip Pan Left",
+  "version": 1,
+  "durationMs": 420,
+  "opticalFlow": true,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.78, "value": 0.7, "curve": "easeIn" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "offsetX": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": -420.0, "curve": "easeIn" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 1.0, "value": 20.0, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.25, "value": 1.0, "curve": "easeOut" }
+    ],
+    "offsetX": [
+      { "t": 0.0, "value": 420.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 20.0, "curve": "linear" },
+      { "t": 0.7, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

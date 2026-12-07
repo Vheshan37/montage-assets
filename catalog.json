@@ -504,6 +504,54 @@
       "version": 1,
       "category": "Dynamic Transitions",
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/impact_push_transition.json"
+    },
+    {
+      "id": "whip_pan_left",
+      "name": "Whip Pan Left",
+      "kind": "transition",
+      "version": 1,
+      "category": "Motion & Whip",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/whip_pan_left.json"
+    },
+    {
+      "id": "whip_pan_right",
+      "name": "Whip Pan Right",
+      "kind": "transition",
+      "version": 1,
+      "category": "Motion & Whip",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/whip_pan_right.json"
+    },
+    {
+      "id": "whip_pan_up",
+      "name": "Whip Pan Up",
+      "kind": "transition",
+      "version": 1,
+      "category": "Motion & Whip",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/whip_pan_up.json"
+    },
+    {
+      "id": "whip_pan_down",
+      "name": "Whip Pan Down",
+      "kind": "transition",
+      "version": 1,
+      "category": "Motion & Whip",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/whip_pan_down.json"
+    },
+    {
+      "id": "directional_smear",
+      "name": "Directional Smear",
+      "kind": "transition",
+      "version": 1,
+      "category": "Motion & Whip",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/directional_smear.json"
+    },
+    {
+      "id": "velocity_snap_cut",
+      "name": "Velocity Snap Cut",
+      "kind": "transition",
+      "version": 1,
+      "category": "Motion & Whip",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/velocity_snap_cut.json"
     }
   ]
 }
