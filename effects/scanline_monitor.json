@@ -1,0 +1,21 @@
+{
+  "id": "scanline_monitor",
+  "name": "Scanline Monitor",
+  "version": 1,
+  "type": "videoEffect",
+  "colorMatrix": [
+    0.88, 0.0, 0.05, 0.0, -4.0,
+    0.02, 1.05, 0.06, 0.0, 2.0,
+    0.04, 0.08, 1.16, 0.0, 8.0,
+    0.0, 0.0, 0.0, 1.0, 0.0
+  ],
+  "effectParams": {
+    "rgbSplitPx": 1.8,
+    "glowIntensity": 0.18,
+    "vignette": 0.42,
+    "grain": 0.15,
+    "scanlines": 0.72,
+    "shakeAmplitude": 0.0,
+    "pulseSpeed": 0.8
+  }
+}

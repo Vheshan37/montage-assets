@@ -1,0 +1,47 @@
+{
+  "id": "data_mosh_flash",
+  "name": "Data Mosh Flash",
+  "version": 1,
+  "durationMs": 420,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.45, "value": 0.85, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 1.15, "curve": "easeIn" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.8, "value": 10.0, "curve": "easeIn" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.6, "value": 12.0, "curve": "linear" }
+    ],
+    "glowIntensity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.85, "value": 0.95, "curve": "easeOut" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.3, "value": 1.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.12, "curve": "linear" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 10.0, "curve": "linear" },
+      { "t": 0.65, "value": 0.0, "curve": "easeOut" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 10.0, "curve": "linear" },
+      { "t": 0.6, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

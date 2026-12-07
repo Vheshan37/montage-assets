@@ -1,0 +1,44 @@
+{
+  "id": "glitch_slice",
+  "name": "Glitch Slice",
+  "version": 1,
+  "durationMs": 380,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.55, "value": 0.7, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "shakeX": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.35, "value": -18.0, "curve": "linear" },
+      { "t": 0.7, "value": 24.0, "curve": "linear" },
+      { "t": 1.0, "value": -40.0, "curve": "easeIn" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.5, "value": 10.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.35, "value": 1.0, "curve": "easeOut" }
+    ],
+    "maskWipe": [
+      { "t": 0.0, "value": 0.02, "curve": "linear" },
+      { "t": 0.45, "value": 0.65, "curve": "linear" },
+      { "t": 0.85, "value": 1.0, "curve": "easeOut" }
+    ],
+    "shakeX": [
+      { "t": 0.0, "value": 22.0, "curve": "linear" },
+      { "t": 0.5, "value": -8.0, "curve": "linear" },
+      { "t": 1.0, "value": 0.0, "curve": "easeOut" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 9.0, "curve": "linear" },
+      { "t": 0.7, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

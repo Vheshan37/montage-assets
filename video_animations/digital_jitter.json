@@ -1,0 +1,34 @@
+{
+  "id": "digital_jitter",
+  "name": "Digital Jitter",
+  "version": 1,
+  "durationMs": 480,
+  "tracks": {
+    "shakeX": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.15, "value": 9.0, "curve": "linear" },
+      { "t": 0.3, "value": -11.0, "curve": "linear" },
+      { "t": 0.45, "value": 7.0, "curve": "linear" },
+      { "t": 0.6, "value": -5.0, "curve": "linear" },
+      { "t": 0.8, "value": 0.0, "curve": "easeOut" }
+    ],
+    "shakeY": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.2, "value": -5.0, "curve": "linear" },
+      { "t": 0.4, "value": 6.0, "curve": "linear" },
+      { "t": 0.65, "value": -3.0, "curve": "linear" },
+      { "t": 0.85, "value": 0.0, "curve": "easeOut" }
+    ],
+    "rgbSplit": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.25, "value": 8.0, "curve": "linear" },
+      { "t": 0.55, "value": -5.0, "curve": "linear" },
+      { "t": 0.85, "value": 0.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.3, "value": 1.06, "curve": "linear" },
+      { "t": 0.8, "value": 1.0, "curve": "easeOut" }
+    ]
+  }
+}

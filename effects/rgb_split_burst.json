@@ -1,0 +1,21 @@
+{
+  "id": "rgb_split_burst",
+  "name": "RGB Split Burst",
+  "version": 1,
+  "type": "videoEffect",
+  "colorMatrix": [
+    1.1, 0.0, 0.04, 0.0, 0.0,
+    0.0, 1.0, 0.0, 0.0, 0.0,
+    0.04, 0.0, 1.12, 0.0, 0.0,
+    0.0, 0.0, 0.0, 1.0, 0.0
+  ],
+  "effectParams": {
+    "rgbSplitPx": 8.5,
+    "glowIntensity": 0.3,
+    "vignette": 0.22,
+    "grain": 0.12,
+    "scanlines": 0.1,
+    "shakeAmplitude": 2.2,
+    "pulseSpeed": 3.2
+  }
+}

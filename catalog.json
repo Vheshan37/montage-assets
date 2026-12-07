@@ -278,7 +278,7 @@
       "name": "Cyberpunk VHS",
       "kind": "videoEffect",
       "version": 1,
-      "category": "Retro",
+      "category": "Digital & Glitch",
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/cyberpunk_vhs_2027.json"
     },
     {
@@ -376,6 +376,46 @@
       "version": 1,
       "category": "Cinematic & Film",
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/cinematic_dissolve.json"
+    },
+    {
+      "id": "rgb_split_burst",
+      "name": "RGB Split Burst",
+      "kind": "videoEffect",
+      "version": 1,
+      "category": "Digital & Glitch",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/rgb_split_burst.json"
+    },
+    {
+      "id": "scanline_monitor",
+      "name": "Scanline Monitor",
+      "kind": "videoEffect",
+      "version": 1,
+      "category": "Digital & Glitch",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/scanline_monitor.json"
+    },
+    {
+      "id": "digital_jitter",
+      "name": "Digital Jitter",
+      "kind": "videoAnimation",
+      "version": 1,
+      "category": "Digital & Glitch",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/video_animations/digital_jitter.json"
+    },
+    {
+      "id": "glitch_slice",
+      "name": "Glitch Slice",
+      "kind": "transition",
+      "version": 1,
+      "category": "Digital & Glitch",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/glitch_slice.json"
+    },
+    {
+      "id": "data_mosh_flash",
+      "name": "Data Mosh Flash",
+      "kind": "transition",
+      "version": 1,
+      "category": "Digital & Glitch",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/data_mosh_flash.json"
     }
   ]
 }
