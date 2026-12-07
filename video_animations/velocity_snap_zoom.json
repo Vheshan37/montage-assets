@@ -1,0 +1,21 @@
+{
+  "id": "velocity_snap_zoom",
+  "name": "Velocity Snap Zoom",
+  "version": 1,
+  "durationMs": 550,
+  "tracks": {
+    "scale": [
+      { "t": 0.0, "value": 1.48, "curve": "linear" },
+      { "t": 0.55, "value": 0.97, "curve": "backOut" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 12.0, "curve": "linear" },
+      { "t": 0.45, "value": 0.0, "curve": "easeOut" }
+    ],
+    "opacity": [
+      { "t": 0.0, "value": 0.35, "curve": "linear" },
+      { "t": 0.25, "value": 1.0, "curve": "easeOut" }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "bass_shake_hit",
+  "name": "Bass Shake Hit",
+  "version": 1,
+  "durationMs": 500,
+  "tracks": {
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.15, "value": 1.1, "curve": "easeOut" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "shakeX": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.12, "value": 14.0, "curve": "linear" },
+      { "t": 0.24, "value": -12.0, "curve": "linear" },
+      { "t": 0.36, "value": 8.0, "curve": "linear" },
+      { "t": 0.52, "value": -4.0, "curve": "linear" },
+      { "t": 0.72, "value": 0.0, "curve": "easeOut" }
+    ],
+    "shakeY": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.16, "value": -9.0, "curve": "linear" },
+      { "t": 0.32, "value": 7.0, "curve": "linear" },
+      { "t": 0.5, "value": -3.0, "curve": "linear" },
+      { "t": 0.72, "value": 0.0, "curve": "easeOut" }
+    ],
+    "rotation": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.18, "value": 1.8, "curve": "linear" },
+      { "t": 0.36, "value": -1.2, "curve": "linear" },
+      { "t": 0.65, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

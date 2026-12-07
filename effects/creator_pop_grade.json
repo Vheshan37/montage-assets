@@ -1,0 +1,21 @@
+{
+  "id": "creator_pop_grade",
+  "name": "Creator Pop Grade",
+  "version": 1,
+  "type": "colorFilter",
+  "colorMatrix": [
+    1.18, -0.05, -0.03, 0.0, -6.0,
+    -0.03, 1.15, -0.03, 0.0, -4.0,
+    -0.04, -0.04, 1.2, 0.0, -4.0,
+    0.0, 0.0, 0.0, 1.0, 0.0
+  ],
+  "effectParams": {
+    "rgbSplitPx": 0.0,
+    "glowIntensity": 0.12,
+    "vignette": 0.18,
+    "grain": 0.0,
+    "scanlines": 0.0,
+    "shakeAmplitude": 0.0,
+    "pulseSpeed": 0.0
+  }
+}

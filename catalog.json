@@ -280,6 +280,54 @@
       "version": 1,
       "category": "Retro",
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/cyberpunk_vhs_2027.json"
+    },
+    {
+      "id": "beat_drop_punch",
+      "name": "Beat Drop Punch",
+      "kind": "videoAnimation",
+      "version": 1,
+      "category": "Viral & Beat-Sync",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/video_animations/beat_drop_punch.json"
+    },
+    {
+      "id": "beat_flash_pulse",
+      "name": "Beat Flash Pulse",
+      "kind": "videoEffect",
+      "version": 1,
+      "category": "Viral & Beat-Sync",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/beat_flash_pulse.json"
+    },
+    {
+      "id": "velocity_snap_zoom",
+      "name": "Velocity Snap Zoom",
+      "kind": "videoAnimation",
+      "version": 1,
+      "category": "Viral & Beat-Sync",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/video_animations/velocity_snap_zoom.json"
+    },
+    {
+      "id": "bass_shake_hit",
+      "name": "Bass Shake Hit",
+      "kind": "videoAnimation",
+      "version": 1,
+      "category": "Viral & Beat-Sync",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/video_animations/bass_shake_hit.json"
+    },
+    {
+      "id": "creator_pop_grade",
+      "name": "Creator Pop Grade",
+      "kind": "colorFilter",
+      "version": 1,
+      "category": "Viral & Beat-Sync",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/creator_pop_grade.json"
+    },
+    {
+      "id": "flash_cut_strobe",
+      "name": "Flash Cut Strobe",
+      "kind": "transition",
+      "version": 1,
+      "category": "Viral & Beat-Sync",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/flash_cut_strobe.json"
     }
   ]
 }

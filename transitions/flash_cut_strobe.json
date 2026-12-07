@@ -1,0 +1,36 @@
+{
+  "id": "flash_cut_strobe",
+  "name": "Flash Cut Strobe",
+  "version": 1,
+  "durationMs": 320,
+  "outgoingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.4, "value": 0.25, "curve": "easeIn" },
+      { "t": 1.0, "value": 0.0, "curve": "easeIn" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 1.0, "value": 1.14, "curve": "easeIn" }
+    ],
+    "glowIntensity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.85, "value": 1.0, "curve": "easeOut" },
+      { "t": 1.0, "value": 0.0, "curve": "linear" }
+    ]
+  },
+  "incomingTracks": {
+    "opacity": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.35, "value": 1.0, "curve": "easeOut" }
+    ],
+    "scale": [
+      { "t": 0.0, "value": 1.18, "curve": "linear" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 8.0, "curve": "linear" },
+      { "t": 0.6, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}

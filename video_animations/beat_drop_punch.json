@@ -1,0 +1,32 @@
+{
+  "id": "beat_drop_punch",
+  "name": "Beat Drop Punch",
+  "version": 1,
+  "durationMs": 650,
+  "tracks": {
+    "scale": [
+      { "t": 0.0, "value": 1.0, "curve": "linear" },
+      { "t": 0.16, "value": 1.24, "curve": "backOut" },
+      { "t": 0.45, "value": 0.98, "curve": "easeOut" },
+      { "t": 1.0, "value": 1.0, "curve": "easeOut" }
+    ],
+    "shakeX": [
+      { "t": 0.12, "value": 0.0, "curve": "linear" },
+      { "t": 0.2, "value": 10.0, "curve": "linear" },
+      { "t": 0.28, "value": -8.0, "curve": "linear" },
+      { "t": 0.36, "value": 4.0, "curve": "linear" },
+      { "t": 0.5, "value": 0.0, "curve": "easeOut" }
+    ],
+    "shakeY": [
+      { "t": 0.12, "value": 0.0, "curve": "linear" },
+      { "t": 0.22, "value": -7.0, "curve": "linear" },
+      { "t": 0.32, "value": 5.0, "curve": "linear" },
+      { "t": 0.5, "value": 0.0, "curve": "easeOut" }
+    ],
+    "blurSigma": [
+      { "t": 0.0, "value": 0.0, "curve": "linear" },
+      { "t": 0.18, "value": 8.0, "curve": "easeOut" },
+      { "t": 0.48, "value": 0.0, "curve": "easeOut" }
+    ]
+  }
+}
