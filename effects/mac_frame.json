@@ -1,0 +1,15 @@
+{
+  "id": "mac_frame",
+  "name": "Mac Frame",
+  "version": 1,
+  "type": "videoEffect",
+  "effectParams": {
+    "rgbSplitPx": 0.0,
+    "glowIntensity": 0.0,
+    "vignette": 0.15,
+    "grain": 0.0,
+    "scanlines": 0.0,
+    "shakeAmplitude": 0.0,
+    "pulseSpeed": 0.0
+  }
+}

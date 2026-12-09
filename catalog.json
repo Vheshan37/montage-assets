@@ -752,6 +752,38 @@
       "version": 2,
       "category": "3D & Pro",
       "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/transitions/double_flip_collision_3d.json"
+    },
+    {
+      "id": "blur_box_frame",
+      "name": "Blur Box Frame",
+      "kind": "videoEffect",
+      "version": 1,
+      "category": "Frames",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/blur_box_frame.json"
+    },
+    {
+      "id": "iphone_frame",
+      "name": "iPhone Frame",
+      "kind": "videoEffect",
+      "version": 1,
+      "category": "Frames",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/iphone_frame.json"
+    },
+    {
+      "id": "mac_frame",
+      "name": "Mac Frame",
+      "kind": "videoEffect",
+      "version": 1,
+      "category": "Frames",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/mac_frame.json"
+    },
+    {
+      "id": "instagram_post_frame",
+      "name": "Instagram Post",
+      "kind": "videoEffect",
+      "version": 1,
+      "category": "Frames",
+      "bundleUrl": "https://cdn.jsdelivr.net/gh/Vheshan37/montage-assets@main/effects/instagram_post_frame.json"
     }
   ]
 }
