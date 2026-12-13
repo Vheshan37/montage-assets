@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "yellow_highlight",
+    "name": "Yellow Highlight",
+    "category": "color_blocks",
+    "description": "Clean white lead phrase with solid yellow marker plate on climax",
+    "tags": ["color_blocks", "yellow", "highlight"]
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Lead", "default": "ඉතින් අද අපි" },
+    "climaxText": { "type": "text", "label": "Highlight", "default": "DIGITAL PRODUCT" },
+    "plateColor": { "type": "color", "label": "Plate Color", "default": "#FFD400" }
+  },
+  "layers": [
+    {
+      "id": "lead",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.3, "width": 0.88 },
+      "style": { "fontScale": 0.92, "fontWeight": 800, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 240, "delayMs": 0 } }
+    },
+    {
+      "id": "yellow_plate",
+      "type": "banner",
+      "textBinding": "climaxText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.62, "width": 0.88 },
+      "style": { "fontScale": 1.12, "fontWeight": 900, "color": "#171717", "fill": "#FFD400", "fillBinding": "plateColor", "radius": 5, "paddingH": 14, "paddingV": 5 },
+      "animation": { "in": { "type": "scale_pop", "durationMs": 280, "delayMs": 100 } }
+    }
+  ]
+}

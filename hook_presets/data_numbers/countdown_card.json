@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "countdown_card",
+    "name": "Countdown",
+    "category": "data_numbers",
+    "description": "Bold countdown circle badge with crisp white action copy",
+    "tags": ["data", "countdown", "timer"]
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Count", "default": "03" },
+    "bodyText": { "type": "text", "label": "Title", "default": "STEPS TO LAUNCH" },
+    "accentColor": { "type": "color", "label": "Circle Color", "default": "#EF4444" }
+  },
+  "layers": [
+    {
+      "id": "circle_bg",
+      "type": "shape",
+      "shape": "circle",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.34, "width": 0.24, "height": 0.42 },
+      "style": { "fill": "#EF4444", "fillBinding": "accentColor" },
+      "animation": { "in": { "type": "scale_pop", "durationMs": 280, "delayMs": 0 } }
+    },
+    {
+      "id": "count_num",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.34, "width": 0.24 },
+      "style": { "fontScale": 1.35, "fontWeight": 900, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "counter", "durationMs": 280, "delayMs": 40 } }
+    },
+    {
+      "id": "title",
+      "type": "text",
+      "textBinding": "bodyText",
+      "zIndex": 14,
+      "layout": { "x": 0.5, "y": 0.74, "width": 0.88 },
+      "style": { "fontScale": 0.9, "fontWeight": 900, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "slide_up", "durationMs": 260, "delayMs": 140 } }
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "stop_scrolling",
+    "name": "Stop Scrolling",
+    "category": "editorial",
+    "description": "Bold uppercase sans STOP paired with refined italic serif scrolling",
+    "tags": ["editorial", "serif", "viral", "opening"]
+  },
+  "fonts": {
+    "heading": { "family": "DIN Condensed", "weight": 900 },
+    "editorial": { "family": "Georgia", "weight": 500, "italic": true }
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Bold Word", "default": "STOP" },
+    "climaxText": { "type": "text", "label": "Italic Word", "default": "scrolling" },
+    "accentColor": { "type": "color", "label": "Sparkle Color", "default": "#FFD400" }
+  },
+  "layers": [
+    {
+      "id": "bold_stop",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.34, "width": 0.88 },
+      "style": {
+        "font": "heading",
+        "fontScale": 1.8,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "shadow": { "color": "#000000", "opacity": 0.55, "blur": 14, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 280, "delayMs": 0 } }
+    },
+    {
+      "id": "italic_scroll",
+      "type": "text",
+      "textBinding": "climaxText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.66, "width": 0.86 },
+      "style": {
+        "font": "editorial",
+        "fontScale": 1.35,
+        "fontWeight": 500,
+        "italic": true,
+        "color": "#F5EFE6",
+        "shadow": { "color": "#000000", "opacity": 0.5, "blur": 10, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 320, "delayMs": 140 } }
+    },
+    {
+      "id": "sparkle",
+      "type": "symbol",
+      "symbol": "sparkle",
+      "zIndex": 20,
+      "layout": { "x": 0.84, "y": 0.32 },
+      "style": { "fontScale": 0.85, "color": "#FFD400", "colorBinding": "accentColor" },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 260, "delayMs": 240 } }
+    }
+  ]
+}

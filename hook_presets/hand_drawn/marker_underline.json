@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "marker_underline",
+    "name": "Marker Underline",
+    "category": "hand_drawn",
+    "description": "Crisp white headline with hand-drawn lime underline & sparkle",
+    "tags": ["hand_drawn", "underline", "clean"]
+  },
+  "parameters": {
+    "fullText": { "type": "text", "label": "Headline", "default": "ඉතින් අද අපි DIGITAL PRODUCT" },
+    "lineColor": { "type": "color", "label": "Underline", "default": "#A3E635" }
+  },
+  "layers": [
+    {
+      "id": "head",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.44, "width": 0.9 },
+      "style": {
+        "fontScale": 1.05,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "shadow": { "color": "#000000", "opacity": 0.55, "blur": 10, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "slide_up", "durationMs": 280, "delayMs": 0 } }
+    },
+    {
+      "id": "line",
+      "type": "path",
+      "path": "underline",
+      "zIndex": 16,
+      "layout": { "x": 0.5, "y": 0.68, "width": 0.62, "height": 0.09 },
+      "style": { "color": "#A3E635", "colorBinding": "lineColor" },
+      "animation": { "in": { "type": "hand_draw", "durationMs": 360, "delayMs": 140 } }
+    },
+    {
+      "id": "star",
+      "type": "symbol",
+      "symbol": "sparkle",
+      "zIndex": 20,
+      "layout": { "x": 0.86, "y": 0.28 },
+      "style": { "fontScale": 0.72, "color": "#A3E635", "colorBinding": "lineColor" },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 240, "delayMs": 260 } }
+    }
+  ]
+}

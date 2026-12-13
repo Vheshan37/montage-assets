@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "scribble_highlight",
+    "name": "Scribble Highlight",
+    "category": "hand_drawn",
+    "description": "Hand-drawn highlighter scribble stroke behind bold keyword",
+    "tags": ["hand_drawn", "scribble", "highlight"]
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Top Line", "default": "ඉතින් අද අපි" },
+    "climaxText": { "type": "text", "label": "Highlighted Word", "default": "DIGITAL" },
+    "inkColor": { "type": "color", "label": "Marker Color", "default": "#FFD400" }
+  },
+  "layers": [
+    {
+      "id": "lead",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.28, "width": 0.88 },
+      "style": { "fontScale": 0.92, "fontWeight": 800, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 240, "delayMs": 0 } }
+    },
+    {
+      "id": "scribble_bg",
+      "type": "path",
+      "path": "scribble_highlight",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.62, "width": 0.62, "height": 0.22 },
+      "style": { "color": "#FFD400", "colorBinding": "inkColor" },
+      "animation": { "in": { "type": "hand_draw", "durationMs": 360, "delayMs": 100 } }
+    },
+    {
+      "id": "keyword",
+      "type": "text",
+      "textBinding": "climaxText",
+      "zIndex": 18,
+      "layout": { "x": 0.5, "y": 0.62, "width": 0.8 },
+      "style": { "fontScale": 1.38, "fontWeight": 900, "color": "#111827" },
+      "animation": { "in": { "type": "scale_pop", "durationMs": 260, "delayMs": 180 } }
+    }
+  ]
+}

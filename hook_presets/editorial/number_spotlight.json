@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "number_spotlight",
+    "name": "Number Spotlight",
+    "category": "editorial",
+    "description": "Yellow square number badge paired with bold white headline",
+    "tags": ["editorial", "number", "yellow"]
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Number", "default": "5" },
+    "climaxText": { "type": "text", "label": "Word", "default": "SECONDS" },
+    "plateColor": { "type": "color", "label": "Badge Color", "default": "#FFD400" }
+  },
+  "layers": [
+    {
+      "id": "num_badge",
+      "type": "banner",
+      "textBinding": "heroText",
+      "zIndex": 15,
+      "transform": { "rotation": -0.05 },
+      "layout": { "x": 0.28, "y": 0.5, "width": 0.28 },
+      "style": {
+        "fontScale": 1.85,
+        "fontWeight": 900,
+        "color": "#171717",
+        "fill": "#FFD400",
+        "fillBinding": "plateColor",
+        "radius": 10,
+        "paddingH": 14,
+        "paddingV": 8
+      },
+      "animation": { "in": { "type": "stamp", "durationMs": 280, "delayMs": 0 } }
+    },
+    {
+      "id": "word_right",
+      "type": "text",
+      "textBinding": "climaxText",
+      "zIndex": 14,
+      "layout": { "x": 0.66, "y": 0.5, "width": 0.54 },
+      "style": {
+        "fontScale": 1.45,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "shadow": { "color": "#000000", "opacity": 0.55, "blur": 12, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 120, "from": { "offsetX": 20, "opacity": 0 } } }
+    }
+  ]
+}

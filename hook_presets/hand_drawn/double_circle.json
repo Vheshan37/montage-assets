@@ -1,0 +1,44 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "double_circle",
+    "name": "Double Circle",
+    "category": "hand_drawn",
+    "description": "Double-loop hand-drawn crimson ring circling the key phrase",
+    "tags": ["hand_drawn", "circle", "editorial"]
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Top Line", "default": "ඉතින් අද අපි" },
+    "climaxText": { "type": "text", "label": "Circled Word", "default": "එකක්" },
+    "ringColor": { "type": "color", "label": "Ring Color", "default": "#EF4444" }
+  },
+  "layers": [
+    {
+      "id": "top",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.26, "width": 0.88 },
+      "style": { "fontScale": 0.9, "fontWeight": 800, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 240, "delayMs": 0 } }
+    },
+    {
+      "id": "circled_word",
+      "type": "text",
+      "textBinding": "climaxText",
+      "zIndex": 14,
+      "layout": { "x": 0.5, "y": 0.6, "width": 0.7 },
+      "style": { "fontScale": 1.4, "fontWeight": 900, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "scale_pop", "durationMs": 260, "delayMs": 90 } }
+    },
+    {
+      "id": "double_ring",
+      "type": "path",
+      "path": "double_circle",
+      "zIndex": 18,
+      "layout": { "x": 0.5, "y": 0.6, "width": 0.52, "height": 0.34 },
+      "style": { "color": "#EF4444", "colorBinding": "ringColor" },
+      "animation": { "in": { "type": "hand_draw", "durationMs": 420, "delayMs": 140 } }
+    }
+  ]
+}

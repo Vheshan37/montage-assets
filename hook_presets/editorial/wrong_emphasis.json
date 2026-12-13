@@ -1,0 +1,100 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "wrong_emphasis",
+    "name": "Wrong Emphasis",
+    "category": "editorial",
+    "version": "1.0.0",
+    "description": "Mixed bold sans & italic serif with pink pill keyword & decorative cross",
+    "tags": ["editorial", "bold", "serif", "keyword", "flagship"]
+  },
+  "fonts": {
+    "heading": { "family": "DIN Condensed", "weight": 900 },
+    "editorial": { "family": "Georgia", "weight": 500, "italic": true }
+  },
+  "parameters": {
+    "lineOne": { "type": "text", "label": "First Line", "default": "MOST PEOPLE" },
+    "lineTwo": { "type": "text", "label": "Supporting Line", "default": "get this" },
+    "keyword": { "type": "text", "label": "Highlighted Keyword", "default": "WRONG" },
+    "accent": { "type": "color", "label": "Pill Accent", "default": "#FF75B5" },
+    "animationSpeed": { "type": "number", "label": "Speed", "default": 1.0, "min": 0.5, "max": 2.0 }
+  },
+  "layers": [
+    {
+      "id": "line_one",
+      "type": "text",
+      "role": "kicker",
+      "textBinding": "lineOne",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.24, "width": 0.9 },
+      "style": {
+        "font": "heading",
+        "fontScale": 1.22,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "shadow": { "color": "#000000", "opacity": 0.5, "blur": 10, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "slide_up", "durationMs": 320, "delayMs": 0, "easing": "easeOutCubic" } }
+    },
+    {
+      "id": "line_two",
+      "type": "text",
+      "role": "supporting",
+      "textBinding": "lineTwo",
+      "zIndex": 11,
+      "layout": { "x": 0.36, "y": 0.56, "width": 0.48 },
+      "style": {
+        "font": "editorial",
+        "fontScale": 1.05,
+        "fontWeight": 500,
+        "italic": true,
+        "color": "#E8C879",
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 8, "offsetY": 2 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 340, "delayMs": 130, "easing": "easeOutBack" } }
+    },
+    {
+      "id": "keyword_pill",
+      "type": "banner",
+      "role": "hero",
+      "textBinding": "keyword",
+      "zIndex": 15,
+      "transform": { "rotation": -0.04 },
+      "layout": { "x": 0.72, "y": 0.58, "width": 0.46 },
+      "style": {
+        "font": "heading",
+        "fontScale": 1.08,
+        "fontWeight": 900,
+        "color": "#171717",
+        "fill": "#FF75B5",
+        "fillBinding": "accent",
+        "radius": 10,
+        "paddingH": 14,
+        "paddingV": 5,
+        "shadow": { "color": "#000000", "opacity": 0.4, "blur": 10, "offsetY": 3 }
+      },
+      "animation": {
+        "in": { "type": "scale_pop", "durationMs": 280, "delayMs": 260, "easing": "easeOutBack" },
+        "tracks": [
+          {
+            "property": "transform.scale",
+            "keyframes": [
+              { "timeMs": 260, "value": 0.55 },
+              { "timeMs": 380, "value": 1.12, "easing": "easeOutCubic" },
+              { "timeMs": 480, "value": 1.0, "easing": "easeOutBack" }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "id": "deco_cross",
+      "type": "symbol",
+      "symbol": "cross",
+      "zIndex": 20,
+      "layout": { "x": 0.88, "y": 0.28 },
+      "style": { "fontScale": 0.72, "color": "#FF75B5", "colorBinding": "accent" },
+      "animation": { "in": { "type": "stamp", "durationMs": 240, "delayMs": 360 } }
+    }
+  ]
+}

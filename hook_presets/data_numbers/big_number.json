@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "big_number",
+    "name": "Big Number",
+    "category": "data_numbers",
+    "description": "Oversized gold statistic number paired with crisp uppercase label",
+    "tags": ["data", "numbers", "business", "kpi"]
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Number", "default": "10X" },
+    "bodyText": { "type": "text", "label": "Label", "default": "DIGITAL PRODUCT GROWTH" },
+    "numColor": { "type": "color", "label": "Number Color", "default": "#FFD400" }
+  },
+  "layers": [
+    {
+      "id": "giant_num",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.38, "width": 0.9 },
+      "style": {
+        "fontScale": 2.4,
+        "fontWeight": 900,
+        "color": "#FFD400",
+        "colorBinding": "numColor",
+        "shadow": { "color": "#000000", "opacity": 0.55, "blur": 14, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "counter", "durationMs": 340, "delayMs": 0 } }
+    },
+    {
+      "id": "sub_label",
+      "type": "text",
+      "textBinding": "bodyText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.74, "width": 0.88 },
+      "style": { "fontScale": 0.84, "fontWeight": 800, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 140 } }
+    }
+  ]
+}

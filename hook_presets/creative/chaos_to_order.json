@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "chaos_to_order",
+    "name": "Chaos to Order",
+    "category": "creative",
+    "description": "Tilted energetic words snapping into a crisp aligned hook",
+    "tags": ["creative", "kinetic", "chaos"]
+  },
+  "parameters": {
+    "kickerText": { "type": "text", "label": "Top", "default": "WAIT" },
+    "heroText": { "type": "text", "label": "Center", "default": "WATCH" },
+    "climaxText": { "type": "text", "label": "Bottom", "default": "THIS" },
+    "accentColor": { "type": "color", "label": "Accent", "default": "#F43F5E" }
+  },
+  "layers": [
+    {
+      "id": "w1",
+      "type": "banner",
+      "textBinding": "kickerText",
+      "zIndex": 12,
+      "transform": { "rotation": -0.09 },
+      "layout": { "x": 0.34, "y": 0.24, "width": 0.48 },
+      "style": { "fontScale": 0.88, "fontWeight": 900, "color": "#111827", "fill": "#FFD400", "radius": 4, "paddingH": 12, "paddingV": 4 },
+      "animation": { "in": { "type": "stamp", "durationMs": 240, "delayMs": 0 } }
+    },
+    {
+      "id": "w2",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.5, "width": 0.88 },
+      "style": { "fontScale": 1.6, "fontWeight": 900, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 280, "delayMs": 90 } }
+    },
+    {
+      "id": "w3",
+      "type": "banner",
+      "textBinding": "climaxText",
+      "zIndex": 18,
+      "transform": { "rotation": 0.06 },
+      "layout": { "x": 0.66, "y": 0.78, "width": 0.48 },
+      "style": { "fontScale": 0.96, "fontWeight": 900, "color": "#FFFFFF", "fill": "#F43F5E", "fillBinding": "accentColor", "radius": 4, "paddingH": 12, "paddingV": 4 },
+      "animation": { "in": { "type": "stamp", "durationMs": 260, "delayMs": 180 } }
+    }
+  ]
+}

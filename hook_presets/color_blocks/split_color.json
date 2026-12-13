@@ -1,0 +1,35 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "split_color",
+    "name": "Split Color",
+    "category": "color_blocks",
+    "description": "High-contrast black & electric coral dual color blocks",
+    "tags": ["color_blocks", "bold", "split"]
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Dark Block", "default": "ඉතින් අද අපි" },
+    "bottomLineText": { "type": "text", "label": "Coral Block", "default": "DIGITAL PRODUCT" },
+    "accentColor": { "type": "color", "label": "Block 2 Color", "default": "#FF5A36" }
+  },
+  "layers": [
+    {
+      "id": "top_block",
+      "type": "banner",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.34, "width": 0.88 },
+      "style": { "fontScale": 0.96, "fontWeight": 900, "color": "#FFFFFF", "fill": "#111827", "radius": 4, "paddingH": 16, "paddingV": 6 },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 280, "delayMs": 0 } }
+    },
+    {
+      "id": "bottom_block",
+      "type": "banner",
+      "textBinding": "bottomLineText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.64, "width": 0.88 },
+      "style": { "fontScale": 1.0, "fontWeight": 900, "color": "#111827", "fill": "#FF5A36", "fillBinding": "accentColor", "radius": 4, "paddingH": 16, "paddingV": 6 },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 280, "delayMs": 120 } }
+    }
+  ]
+}

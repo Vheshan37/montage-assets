@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "hear_this",
+    "name": "Hear This",
+    "category": "editorial",
+    "description": "Bold white kicker + sky-blue italic serif + pink underlined hero word",
+    "tags": ["editorial", "underline", "blue", "pink"]
+  },
+  "fonts": {
+    "heading": { "family": "DIN Condensed", "weight": 900 },
+    "editorial": { "family": "Georgia", "weight": 500, "italic": true }
+  },
+  "parameters": {
+    "lineOne": { "type": "text", "label": "Kicker", "default": "YOU NEED" },
+    "lineTwo": { "type": "text", "label": "Italic Phrase", "default": "to hear" },
+    "keyword": { "type": "text", "label": "Hero Word", "default": "THIS" },
+    "accentColor": { "type": "color", "label": "Underline", "default": "#FF75B5" }
+  },
+  "layers": [
+    {
+      "id": "kicker",
+      "type": "text",
+      "textBinding": "lineOne",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.22, "width": 0.88 },
+      "style": { "font": "heading", "fontScale": 1.15, "fontWeight": 900, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "slide_up", "durationMs": 260, "delayMs": 0 } }
+    },
+    {
+      "id": "supporting",
+      "type": "text",
+      "textBinding": "lineTwo",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.48, "width": 0.84 },
+      "style": { "font": "editorial", "fontScale": 1.1, "italic": true, "color": "#60A5FA" },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 110 } }
+    },
+    {
+      "id": "hero",
+      "type": "text",
+      "textBinding": "keyword",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.72, "width": 0.8 },
+      "style": { "font": "heading", "fontScale": 1.55, "fontWeight": 900, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 300, "delayMs": 210 } }
+    },
+    {
+      "id": "pink_line",
+      "type": "path",
+      "path": "underline",
+      "zIndex": 18,
+      "layout": { "x": 0.5, "y": 0.87, "width": 0.42, "height": 0.08 },
+      "style": { "color": "#FF75B5", "colorBinding": "accentColor" },
+      "animation": { "in": { "type": "hand_draw", "durationMs": 320, "delayMs": 310 } }
+    }
+  ]
+}

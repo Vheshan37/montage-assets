@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "typography_orbit",
+    "name": "Typography Orbit",
+    "category": "creative",
+    "description": "Sparkle symbols orbiting a bold skewed central headline",
+    "tags": ["creative", "orbit", "sparkle"]
+  },
+  "parameters": {
+    "fullText": { "type": "text", "label": "Center Headline", "default": "DIGITAL PRODUCT" },
+    "accentColor": { "type": "color", "label": "Orbit Color", "default": "#38BDF8" }
+  },
+  "layers": [
+    {
+      "id": "sparkle_left",
+      "type": "symbol",
+      "symbol": "sparkle",
+      "zIndex": 15,
+      "layout": { "x": 0.14, "y": 0.3 },
+      "style": { "fontScale": 0.9, "color": "#38BDF8", "colorBinding": "accentColor" },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 280, "delayMs": 120 } }
+    },
+    {
+      "id": "skew_headline",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 12,
+      "transform": { "skewX": -0.14 },
+      "layout": { "x": 0.5, "y": 0.5, "width": 0.86 },
+      "style": {
+        "fontScale": 1.35,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "shadow": { "color": "#38BDF8", "opacity": 0.45, "blur": 16, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 300, "delayMs": 0 } }
+    },
+    {
+      "id": "sparkle_right",
+      "type": "symbol",
+      "symbol": "sparkle",
+      "zIndex": 15,
+      "layout": { "x": 0.86, "y": 0.72 },
+      "style": { "fontScale": 0.9, "color": "#FFD400" },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 280, "delayMs": 200 } }
+    }
+  ]
+}

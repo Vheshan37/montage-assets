@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "statistic_reveal",
+    "name": "Statistic Reveal",
+    "category": "data_numbers",
+    "description": "Gradient accent bar paired with clean stat & explanation",
+    "tags": ["data", "gradient", "stat"]
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Stat", "default": "$10K" },
+    "bodyText": { "type": "text", "label": "Detail", "default": "MONTHLY REVENUE" }
+  },
+  "layers": [
+    {
+      "id": "grad_bar",
+      "type": "gradient",
+      "zIndex": 8,
+      "layout": { "x": 0.5, "y": 0.5, "width": 0.84, "height": 0.46 },
+      "style": { "gradientColors": ["#2563EB", "#7C3AED"], "radius": 12 },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 300, "delayMs": 0 } }
+    },
+    {
+      "id": "stat_val",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.4, "width": 0.78 },
+      "style": { "fontScale": 1.65, "fontWeight": 900, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "counter", "durationMs": 300, "delayMs": 100 } }
+    },
+    {
+      "id": "stat_desc",
+      "type": "text",
+      "textBinding": "bodyText",
+      "zIndex": 14,
+      "layout": { "x": 0.5, "y": 0.64, "width": 0.78 },
+      "style": { "fontScale": 0.72, "fontWeight": 700, "color": "#E0E7FF" },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 180 } }
+    }
+  ]
+}

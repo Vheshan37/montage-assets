@@ -1,0 +1,41 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "percentage_impact",
+    "name": "Percentage Impact",
+    "category": "data_numbers",
+    "description": "Neon-lime percentage pop over dark pill caption",
+    "tags": ["data", "percentage", "metrics"]
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Percentage", "default": "98%" },
+    "bodyText": { "type": "text", "label": "Caption", "default": "OF CREATORS MISS THIS" },
+    "accentColor": { "type": "color", "label": "Glow Color", "default": "#A3E635" }
+  },
+  "layers": [
+    {
+      "id": "pct",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.36, "width": 0.9 },
+      "style": {
+        "fontScale": 2.25,
+        "fontWeight": 900,
+        "color": "#A3E635",
+        "colorBinding": "accentColor",
+        "shadow": { "color": "#A3E635", "opacity": 0.6, "blur": 22, "offsetY": 0 }
+      },
+      "animation": { "in": { "type": "glow_bloom", "durationMs": 320, "delayMs": 0 } }
+    },
+    {
+      "id": "pill",
+      "type": "banner",
+      "textBinding": "bodyText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.72, "width": 0.86 },
+      "style": { "fontScale": 0.76, "fontWeight": 800, "color": "#FFFFFF", "fill": "#E0111827", "radius": 999, "paddingH": 16, "paddingV": 6 },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 140 } }
+    }
+  ]
+}

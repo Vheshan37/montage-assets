@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "editorial_collision",
+    "name": "Editorial Collision",
+    "category": "creative",
+    "description": "Italic serif colliding with vibrant tilted coral banner & star",
+    "tags": ["creative", "editorial", "collision"]
+  },
+  "fonts": {
+    "editorial": { "family": "Georgia", "weight": 500, "italic": true },
+    "heading": { "family": "DIN Condensed", "weight": 900 }
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Serif Line", "default": "Most people" },
+    "bottomLineText": { "type": "text", "label": "Impact Strip", "default": "GET THIS WRONG" },
+    "accentColor": { "type": "color", "label": "Strip Color", "default": "#FF5A36" }
+  },
+  "layers": [
+    {
+      "id": "serif_top",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 12,
+      "layout": { "x": 0.44, "y": 0.34, "width": 0.8 },
+      "style": { "font": "editorial", "fontScale": 1.2, "italic": true, "color": "#F5EFE6" },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 0, "from": { "offsetX": -22, "opacity": 0 } } }
+    },
+    {
+      "id": "coral_strip",
+      "type": "banner",
+      "textBinding": "bottomLineText",
+      "zIndex": 16,
+      "transform": { "rotation": -0.04 },
+      "layout": { "x": 0.54, "y": 0.64, "width": 0.88 },
+      "style": { "font": "heading", "fontScale": 1.05, "fontWeight": 900, "color": "#FFFFFF", "fill": "#FF5A36", "fillBinding": "accentColor", "radius": 6, "paddingH": 16, "paddingV": 6 },
+      "animation": { "in": { "type": "stamp", "durationMs": 280, "delayMs": 120 } }
+    },
+    {
+      "id": "star_sym",
+      "type": "symbol",
+      "symbol": "star",
+      "zIndex": 20,
+      "layout": { "x": 0.84, "y": 0.28 },
+      "style": { "fontScale": 0.82, "color": "#FFD400" },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 240, "delayMs": 240 } }
+    }
+  ]
+}

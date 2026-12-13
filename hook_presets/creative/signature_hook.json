@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "signature_hook",
+    "name": "Signature Hook",
+    "category": "creative",
+    "description": "Montage flagship quote mark + editorial headline + gradient accent bar",
+    "tags": ["creative", "signature", "montage", "flagship"]
+  },
+  "fonts": {
+    "editorial": { "family": "Georgia", "weight": 600, "italic": true },
+    "heading": { "family": "DIN Condensed", "weight": 900 }
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Quote Line", "default": "ඉතින් අද අපි" },
+    "bottomLineText": { "type": "text", "label": "Signature Line", "default": "DIGITAL PRODUCT" },
+    "accentColor": { "type": "color", "label": "Quote Mark", "default": "#FF7A00" }
+  },
+  "layers": [
+    {
+      "id": "quote_sym",
+      "type": "symbol",
+      "symbol": "quote",
+      "zIndex": 18,
+      "layout": { "x": 0.16, "y": 0.24 },
+      "style": { "fontScale": 1.6, "color": "#FF7A00", "colorBinding": "accentColor" },
+      "animation": { "in": { "type": "scale_pop", "durationMs": 260, "delayMs": 0 } }
+    },
+    {
+      "id": "grad_accent",
+      "type": "gradient",
+      "zIndex": 8,
+      "layout": { "x": 0.5, "y": 0.82, "width": 0.56, "height": 0.045 },
+      "style": { "gradientColors": ["#FF7A00", "#FFD400"], "radius": 99 },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 320, "delayMs": 220 } }
+    },
+    {
+      "id": "top_copy",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.36, "width": 0.86 },
+      "style": { "font": "editorial", "fontScale": 1.0, "italic": true, "color": "#F5EFE6" },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 60 } }
+    },
+    {
+      "id": "bottom_copy",
+      "type": "text",
+      "textBinding": "bottomLineText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.62, "width": 0.9 },
+      "style": { "font": "heading", "fontScale": 1.38, "fontWeight": 900, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 300, "delayMs": 140 } }
+    }
+  ]
+}

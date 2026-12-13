@@ -1,0 +1,37 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "double_banner",
+    "name": "Double Banner",
+    "category": "color_blocks",
+    "description": "Opposing tilted white & crimson banners with punchy hierarchy",
+    "tags": ["color_blocks", "banner", "tilted"]
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "White Banner", "default": "ඉතින් අද අපි" },
+    "bottomLineText": { "type": "text", "label": "Red Banner", "default": "DIGITAL PRODUCT" },
+    "accentColor": { "type": "color", "label": "Banner 2", "default": "#DC2626" }
+  },
+  "layers": [
+    {
+      "id": "b1",
+      "type": "banner",
+      "textBinding": "topLineText",
+      "zIndex": 12,
+      "transform": { "rotation": -0.03 },
+      "layout": { "x": 0.48, "y": 0.35, "width": 0.86 },
+      "style": { "fontScale": 0.92, "fontWeight": 900, "color": "#111827", "fill": "#F8FAFC", "radius": 4, "paddingH": 14, "paddingV": 5 },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 0, "from": { "offsetX": -24, "opacity": 0 } } }
+    },
+    {
+      "id": "b2",
+      "type": "banner",
+      "textBinding": "bottomLineText",
+      "zIndex": 16,
+      "transform": { "rotation": 0.025 },
+      "layout": { "x": 0.52, "y": 0.64, "width": 0.88 },
+      "style": { "fontScale": 0.96, "fontWeight": 900, "color": "#FFFFFF", "fill": "#DC2626", "fillBinding": "accentColor", "radius": 4, "paddingH": 14, "paddingV": 5 },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 120, "from": { "offsetX": 24, "opacity": 0 } } }
+    }
+  ]
+}
