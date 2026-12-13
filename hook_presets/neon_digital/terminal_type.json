@@ -1,0 +1,59 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "terminal_type",
+    "name": "Terminal Type",
+    "category": "neon_digital",
+    "description": "Developer console card with lime-green command headline"
+  },
+  "parameters": {
+    "kickerText": { "type": "text", "label": "Prompt", "default": "$ montage --hook" },
+    "fullText": { "type": "text", "label": "Output", "default": "DIGITAL PRODUCT එකක්" },
+    "terminalColor": { "type": "color", "label": "Terminal Green", "default": "#A8FF60" }
+  },
+  "layers": [
+    {
+      "id": "term_box",
+      "type": "shape",
+      "shape": "rounded_rectangle",
+      "zIndex": 5,
+      "layout": { "x": 0.5, "y": 0.5, "width": 0.9, "height": 0.54 },
+      "style": {
+        "fill": "#E8101A14",
+        "borderColor": "#A8FF60",
+        "borderWidth": 1.2,
+        "radius": 8
+      },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 260, "delayMs": 0 } }
+    },
+    {
+      "id": "prompt",
+      "type": "text",
+      "textBinding": "kickerText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.34, "width": 0.82 },
+      "style": {
+        "fontScale": 0.62,
+        "fontWeight": 600,
+        "color": "#E9F4E7",
+        "uppercaseEnglish": false
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 220, "delayMs": 80, "from": { "offsetX": -10, "opacity": 0 } } }
+    },
+    {
+      "id": "headline",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.58, "width": 0.84 },
+      "style": {
+        "fontScale": 0.98,
+        "fontWeight": 900,
+        "color": "#A8FF60",
+        "colorBinding": "terminalColor",
+        "shadow": { "color": "#A8FF60", "opacity": 0.45, "blur": 14, "offsetY": 0 }
+      },
+      "animation": { "in": { "type": "word_stagger", "durationMs": 280, "delayMs": 140 } }
+    }
+  ]
+}

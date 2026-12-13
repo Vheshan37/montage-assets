@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "warning_label",
+    "name": "Warning Label",
+    "category": "bold_creator",
+    "description": "Black condensed headline with tilted yellow caution sticker"
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Headline", "default": "DIGITAL PRODUCT" },
+    "stickerText": { "type": "text", "label": "Caution Tag", "default": "අවධානයෙන්" },
+    "cautionColor": { "type": "color", "label": "Caution Color", "default": "#FFE14A" }
+  },
+  "layers": [
+    {
+      "id": "caution_badge",
+      "type": "banner",
+      "textBinding": "stickerText",
+      "zIndex": 20,
+      "transform": { "rotation": -0.06 },
+      "layout": { "x": 0.36, "y": 0.28, "width": 0.54 },
+      "style": {
+        "fontScale": 0.72,
+        "fontWeight": 900,
+        "color": "#171717",
+        "fill": "#FFE14A",
+        "fillBinding": "cautionColor",
+        "borderColor": "#171717",
+        "borderWidth": 1.6,
+        "radius": 4,
+        "paddingH": 12,
+        "paddingV": 4
+      },
+      "animation": { "in": { "type": "stamp", "durationMs": 260, "delayMs": 120, "from": { "scale": 1.55, "rotation": -0.15, "opacity": 0 } } }
+    },
+    {
+      "id": "white_plate",
+      "type": "banner",
+      "textBinding": "heroText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.58, "width": 0.9 },
+      "style": {
+        "fontScale": 1.12,
+        "fontWeight": 900,
+        "color": "#171717",
+        "fill": "#FFFFFF",
+        "radius": 6,
+        "paddingH": 16,
+        "paddingV": 8,
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 12, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 280, "delayMs": 0, "from": { "scale": 1.24, "opacity": 0 } } }
+    }
+  ]
+}

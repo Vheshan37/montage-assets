@@ -1,0 +1,48 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "sinhala_editorial",
+    "name": "Sinhala Editorial",
+    "category": "sinhala_first",
+    "description": "Warm parchment Sinhala headline with condensed crimson label"
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Sinhala Line", "default": "ඉතින් අද අපි කතා කරමු" },
+    "climaxText": { "type": "text", "label": "English Label", "default": "DIGITAL PRODUCT" },
+    "labelColor": { "type": "color", "label": "Label Color", "default": "#B23A32" }
+  },
+  "layers": [
+    {
+      "id": "sin_serif",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.38, "width": 0.9 },
+      "style": {
+        "fontScale": 1.05,
+        "fontWeight": 800,
+        "color": "#F0E5D2",
+        "shadow": { "color": "#000000", "opacity": 0.5, "blur": 10, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 320, "delayMs": 0, "from": { "offsetY": 10, "opacity": 0 } } }
+    },
+    {
+      "id": "eng_label",
+      "type": "banner",
+      "textBinding": "climaxText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.68, "width": 0.72 },
+      "style": {
+        "fontScale": 0.76,
+        "fontWeight": 900,
+        "color": "#F0E5D2",
+        "fill": "#B23A32",
+        "fillBinding": "labelColor",
+        "radius": 3,
+        "paddingH": 12,
+        "paddingV": 4
+      },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 280, "delayMs": 140 } }
+    }
+  ]
+}

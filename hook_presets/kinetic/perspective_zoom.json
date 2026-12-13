@@ -1,0 +1,40 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "perspective_zoom",
+    "name": "Perspective Zoom",
+    "category": "kinetic",
+    "description": "Words surge from background into foreground with amber accent"
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Lead", "default": "ඉතින් අද අපි" },
+    "climaxText": { "type": "text", "label": "Zoom Word", "default": "DIGITAL" },
+    "accentColor": { "type": "color", "label": "Amber Color", "default": "#FFB703" }
+  },
+  "layers": [
+    {
+      "id": "lead",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.3, "width": 0.88 },
+      "style": { "fontScale": 0.88, "fontWeight": 800, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 280, "delayMs": 0, "from": { "scale": 0.45, "opacity": 0 } } }
+    },
+    {
+      "id": "zoom_hero",
+      "type": "text",
+      "textBinding": "climaxText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.6, "width": 0.94 },
+      "style": {
+        "fontScale": 1.85,
+        "fontWeight": 900,
+        "color": "#FFB703",
+        "colorBinding": "accentColor",
+        "shadow": { "color": "#14213D", "opacity": 0.85, "blur": 14, "offsetY": 5 }
+      },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 360, "delayMs": 100, "from": { "scale": 0.35, "opacity": 0 } } }
+    }
+  ]
+}

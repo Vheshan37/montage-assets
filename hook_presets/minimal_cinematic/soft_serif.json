@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "soft_serif",
+    "name": "Soft Serif",
+    "category": "minimal_cinematic",
+    "description": "Warm parchment editorial phrase with thin divider line"
+  },
+  "parameters": {
+    "fullText": { "type": "text", "label": "Phrase", "default": "ඉතින් අද අපි කතා කරමු" },
+    "lineColor": { "type": "color", "label": "Divider Color", "default": "#BDA47C" }
+  },
+  "layers": [
+    {
+      "id": "serif_line",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.42, "width": 0.88 },
+      "style": {
+        "fontScale": 0.96,
+        "fontWeight": 600,
+        "italic": true,
+        "color": "#E9DDC9",
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 8, "offsetY": 2 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 360, "delayMs": 0, "from": { "offsetY": 10, "opacity": 0 } } }
+    },
+    {
+      "id": "divider",
+      "type": "shape",
+      "shape": "rounded_rectangle",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.66, "width": 0.36, "height": 0.018 },
+      "style": { "fill": "#BDA47C", "fillBinding": "lineColor", "radius": 99 },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 320, "delayMs": 140 } }
+    }
+  ]
+}

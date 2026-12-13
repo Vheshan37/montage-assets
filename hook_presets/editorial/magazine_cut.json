@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "magazine_cut",
+    "name": "Magazine Cut",
+    "category": "editorial",
+    "description": "Asymmetric cream magazine title with tiny rotated side label"
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Title", "default": "කතා කරමු" },
+    "stickerText": { "type": "text", "label": "Side Label", "default": "VOL. 01" },
+    "bodyText": { "type": "text", "label": "Subhead", "default": "DIGITAL PRODUCT එකක්" }
+  },
+  "layers": [
+    {
+      "id": "side_label",
+      "type": "banner",
+      "textBinding": "stickerText",
+      "zIndex": 20,
+      "transform": { "rotation": -0.08 },
+      "layout": { "x": 0.25, "y": 0.24, "width": 0.36 },
+      "style": {
+        "fontScale": 0.56,
+        "fontWeight": 700,
+        "color": "#262626",
+        "fill": "#A6A18D",
+        "radius": 2,
+        "paddingH": 8,
+        "paddingV": 3
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 100, "from": { "offsetX": -14, "opacity": 0 } } }
+    },
+    {
+      "id": "title_main",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 12,
+      "layout": { "x": 0.52, "y": 0.48, "width": 0.9 },
+      "style": {
+        "fontScale": 1.55,
+        "fontWeight": 900,
+        "color": "#EDE3D2",
+        "shadow": { "color": "#000000", "opacity": 0.5, "blur": 12, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 340, "delayMs": 0 } }
+    },
+    {
+      "id": "sub_line",
+      "type": "text",
+      "textBinding": "bodyText",
+      "zIndex": 14,
+      "layout": { "x": 0.5, "y": 0.76, "width": 0.88 },
+      "style": {
+        "fontScale": 0.8,
+        "fontWeight": 700,
+        "italic": true,
+        "color": "#EDE3D2"
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 180, "from": { "offsetY": 10, "opacity": 0 } } }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "red_alert",
+    "name": "Red Alert",
+    "category": "bold_creator",
+    "description": "Tilted red warning banners with high-contrast yellow accent"
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Top Strip", "default": "ඉතින් අද අපි" },
+    "bottomLineText": { "type": "text", "label": "Alert Strip", "default": "කතා කරමු DIGITAL PRODUCT" },
+    "bannerColor": { "type": "color", "label": "Banner Color", "default": "#E73535" }
+  },
+  "layers": [
+    {
+      "id": "top_strip",
+      "type": "banner",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "transform": { "rotation": -0.035 },
+      "layout": { "x": 0.5, "y": 0.36, "width": 0.88 },
+      "style": {
+        "fontScale": 0.88,
+        "fontWeight": 900,
+        "color": "#F5F1E8",
+        "fill": "#E73535",
+        "fillBinding": "bannerColor",
+        "radius": 4,
+        "paddingH": 14,
+        "paddingV": 5,
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 10, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 300, "delayMs": 0, "easing": "easeOutCubic" } }
+    },
+    {
+      "id": "bottom_strip",
+      "type": "banner",
+      "textBinding": "bottomLineText",
+      "zIndex": 15,
+      "transform": { "rotation": -0.02 },
+      "layout": { "x": 0.5, "y": 0.62, "width": 0.92 },
+      "style": {
+        "fontScale": 0.88,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "accentWordColor": "#FFD400",
+        "fill": "#B91C1C",
+        "radius": 4,
+        "paddingH": 14,
+        "paddingV": 5,
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 10, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 320, "delayMs": 120, "easing": "easeOutCubic" } }
+    }
+  ]
+}

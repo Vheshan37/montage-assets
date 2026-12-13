@@ -1,0 +1,56 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "swiss_grid",
+    "name": "Swiss Grid",
+    "category": "editorial",
+    "description": "Strict Swiss grid with oversized orange index number & aligned type"
+  },
+  "parameters": {
+    "kickerText": { "type": "text", "label": "Index Number", "default": "01" },
+    "fullText": { "type": "text", "label": "Grid Headline", "default": "ඉතින් අද අපි කතා කරමු DIGITAL PRODUCT" },
+    "accentColor": { "type": "color", "label": "Grid Accent", "default": "#FF5B35" }
+  },
+  "layers": [
+    {
+      "id": "grid_card",
+      "type": "shape",
+      "shape": "rounded_rectangle",
+      "zIndex": 5,
+      "layout": { "x": 0.5, "y": 0.5, "width": 0.9, "height": 0.62 },
+      "style": {
+        "fill": "#F7F7F2",
+        "radius": 6,
+        "shadow": { "color": "#000000", "opacity": 0.35, "blur": 14, "offsetY": 5 }
+      },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 280, "delayMs": 0 } }
+    },
+    {
+      "id": "index_num",
+      "type": "text",
+      "textBinding": "kickerText",
+      "zIndex": 15,
+      "layout": { "x": 0.2, "y": 0.48, "width": 0.28 },
+      "style": {
+        "fontScale": 1.85,
+        "fontWeight": 900,
+        "color": "#FF5B35",
+        "colorBinding": "accentColor"
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 90, "from": { "offsetX": -12, "opacity": 0 } } }
+    },
+    {
+      "id": "aligned_copy",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 15,
+      "layout": { "x": 0.62, "y": 0.5, "width": 0.56 },
+      "style": {
+        "fontScale": 0.78,
+        "fontWeight": 900,
+        "color": "#171717"
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 150, "from": { "offsetX": 14, "opacity": 0 } } }
+    }
+  ]
+}

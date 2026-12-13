@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "chat_bubble",
+    "name": "Chat Bubble",
+    "category": "ui_notification",
+    "description": "Two alternating chat bubbles with WhatsApp-inspired emphasis"
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Incoming", "default": "ඉතින් අද අපි?" },
+    "bottomLineText": { "type": "text", "label": "Reply", "default": "කතා කරමු DIGITAL PRODUCT එකක්" },
+    "replyColor": { "type": "color", "label": "Reply Bubble", "default": "#DCF8C6" }
+  },
+  "layers": [
+    {
+      "id": "incoming_bubble",
+      "type": "banner",
+      "textBinding": "topLineText",
+      "zIndex": 12,
+      "layout": { "x": 0.36, "y": 0.32, "width": 0.68 },
+      "style": {
+        "fontScale": 0.78,
+        "fontWeight": 700,
+        "color": "#202020",
+        "fill": "#FFFFFF",
+        "radius": 14,
+        "paddingH": 14,
+        "paddingV": 6,
+        "shadow": { "color": "#000000", "opacity": 0.25, "blur": 8, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 260, "delayMs": 0, "from": { "scale": 0.7, "opacity": 0 } } }
+    },
+    {
+      "id": "reply_bubble",
+      "type": "banner",
+      "textBinding": "bottomLineText",
+      "zIndex": 15,
+      "layout": { "x": 0.58, "y": 0.66, "width": 0.76 },
+      "style": {
+        "fontScale": 0.8,
+        "fontWeight": 800,
+        "color": "#111827",
+        "fill": "#DCF8C6",
+        "fillBinding": "replyColor",
+        "radius": 14,
+        "paddingH": 14,
+        "paddingV": 6,
+        "shadow": { "color": "#000000", "opacity": 0.28, "blur": 8, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 280, "delayMs": 150, "from": { "scale": 0.7, "opacity": 0 } } }
+    }
+  ]
+}

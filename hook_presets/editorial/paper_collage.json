@@ -1,0 +1,55 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "paper_collage",
+    "name": "Paper Collage",
+    "category": "editorial",
+    "description": "Layered paper cut-out labels with warm terracotta & cream contrast"
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Cream Paper", "default": "ඉතින් අද අපි" },
+    "bottomLineText": { "type": "text", "label": "Terracotta Cut", "default": "DIGITAL PRODUCT එකක්" },
+    "paperColor": { "type": "color", "label": "Accent Cut", "default": "#C94C3B" }
+  },
+  "layers": [
+    {
+      "id": "cream_cut",
+      "type": "banner",
+      "textBinding": "topLineText",
+      "zIndex": 12,
+      "transform": { "rotation": -0.04 },
+      "layout": { "x": 0.46, "y": 0.36, "width": 0.82 },
+      "style": {
+        "fontScale": 0.9,
+        "fontWeight": 900,
+        "color": "#2A2825",
+        "fill": "#F2E5CF",
+        "radius": 3,
+        "paddingH": 14,
+        "paddingV": 6,
+        "shadow": { "color": "#000000", "opacity": 0.4, "blur": 10, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 0, "from": { "offsetY": -16, "opacity": 0 } } }
+    },
+    {
+      "id": "terracotta_cut",
+      "type": "banner",
+      "textBinding": "bottomLineText",
+      "zIndex": 18,
+      "transform": { "rotation": 0.035 },
+      "layout": { "x": 0.54, "y": 0.62, "width": 0.84 },
+      "style": {
+        "fontScale": 0.92,
+        "fontWeight": 900,
+        "color": "#F2E5CF",
+        "fill": "#C94C3B",
+        "fillBinding": "paperColor",
+        "radius": 3,
+        "paddingH": 14,
+        "paddingV": 6,
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 10, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "stamp", "durationMs": 280, "delayMs": 130, "from": { "scale": 1.35, "rotation": 0.09, "opacity": 0 } } }
+    }
+  ]
+}

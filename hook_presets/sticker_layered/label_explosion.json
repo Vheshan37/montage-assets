@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "label_explosion",
+    "name": "Label Explosion",
+    "category": "sticker_layered",
+    "description": "Floating colorful tag stickers orbiting one central hero phrase"
+  },
+  "parameters": {
+    "kickerText": { "type": "text", "label": "Top Tag", "default": "ඉතින්" },
+    "stickerText": { "type": "text", "label": "Side Tag", "default": "අපි" },
+    "bodyText": { "type": "text", "label": "Hero Phrase", "default": "DIGITAL PRODUCT" },
+    "tagColor": { "type": "color", "label": "Primary Tag", "default": "#FF6B6B" }
+  },
+  "layers": [
+    {
+      "id": "tag_top",
+      "type": "banner",
+      "textBinding": "kickerText",
+      "zIndex": 20,
+      "transform": { "rotation": -0.08 },
+      "layout": { "x": 0.24, "y": 0.24, "width": 0.34 },
+      "style": {
+        "fontScale": 0.64,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "fill": "#FF6B6B",
+        "fillBinding": "tagColor",
+        "radius": 999,
+        "paddingH": 10,
+        "paddingV": 3
+      },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 260, "delayMs": 80, "from": { "scale": 0.5, "opacity": 0 } } }
+    },
+    {
+      "id": "hero_center",
+      "type": "banner",
+      "textBinding": "bodyText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.5, "width": 0.86 },
+      "style": {
+        "fontScale": 1.06,
+        "fontWeight": 900,
+        "color": "#111827",
+        "fill": "#FFE66D",
+        "radius": 8,
+        "paddingH": 16,
+        "paddingV": 7,
+        "shadow": { "color": "#000000", "opacity": 0.4, "blur": 12, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 280, "delayMs": 0, "from": { "scale": 1.25, "opacity": 0 } } }
+    },
+    {
+      "id": "tag_bottom",
+      "type": "banner",
+      "textBinding": "stickerText",
+      "zIndex": 22,
+      "transform": { "rotation": 0.07 },
+      "layout": { "x": 0.76, "y": 0.76, "width": 0.36 },
+      "style": {
+        "fontScale": 0.66,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "fill": "#3A86FF",
+        "radius": 999,
+        "paddingH": 10,
+        "paddingV": 3
+      },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 260, "delayMs": 160, "from": { "scale": 0.5, "opacity": 0 } } }
+    }
+  ]
+}

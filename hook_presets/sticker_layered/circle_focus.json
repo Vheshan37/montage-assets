@@ -1,0 +1,62 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "circle_focus",
+    "name": "Circle Focus",
+    "category": "sticker_layered",
+    "description": "Hand-drawn red oval focus with curved arrow pointer"
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Lead Line", "default": "ඉතින් අද අපි" },
+    "climaxText": { "type": "text", "label": "Focus Word", "default": "එකක්" },
+    "ovalColor": { "type": "color", "label": "Focus Ring", "default": "#F04438" }
+  },
+  "layers": [
+    {
+      "id": "lead",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.25, "width": 0.88 },
+      "style": {
+        "fontScale": 0.88,
+        "fontWeight": 800,
+        "color": "#FFFFFF",
+        "shadow": { "color": "#000000", "opacity": 0.6, "blur": 8, "offsetY": 2 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 0, "from": { "offsetY": 8, "opacity": 0 } } }
+    },
+    {
+      "id": "focus_word",
+      "type": "text",
+      "textBinding": "climaxText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.52, "width": 0.6 },
+      "style": {
+        "fontScale": 1.35,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "shadow": { "color": "#000000", "opacity": 0.5, "blur": 10, "offsetY": 2 }
+      },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 300, "delayMs": 90, "from": { "scale": 0.75, "opacity": 0 } } }
+    },
+    {
+      "id": "focus_oval",
+      "type": "path",
+      "path": "hand_drawn_oval",
+      "zIndex": 20,
+      "layout": { "x": 0.5, "y": 0.52, "width": 0.42, "height": 0.26 },
+      "style": { "color": "#F04438", "colorBinding": "ovalColor" },
+      "animation": { "in": { "type": "hand_draw", "durationMs": 380, "delayMs": 140 } }
+    },
+    {
+      "id": "arrow",
+      "type": "path",
+      "path": "curved_arrow",
+      "zIndex": 22,
+      "layout": { "x": 0.5, "y": 0.8, "width": 0.16, "height": 0.22 },
+      "style": { "color": "#FACC15" },
+      "animation": { "in": { "type": "hand_draw", "durationMs": 320, "delayMs": 260 } }
+    }
+  ]
+}

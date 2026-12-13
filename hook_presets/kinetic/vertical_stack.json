@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "vertical_stack",
+    "name": "Vertical Stack",
+    "category": "kinetic",
+    "description": "Words build vertically layer by layer with bright gold climax"
+  },
+  "parameters": {
+    "kickerText": { "type": "text", "label": "Top", "default": "ඉතින් අද" },
+    "heroText": { "type": "text", "label": "Middle", "default": "DIGITAL" },
+    "climaxText": { "type": "text", "label": "Bottom", "default": "PRODUCT" },
+    "goldColor": { "type": "color", "label": "Gold Accent", "default": "#F4D35E" }
+  },
+  "layers": [
+    {
+      "id": "row1",
+      "type": "text",
+      "textBinding": "kickerText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.22, "width": 0.85 },
+      "style": { "fontScale": 0.88, "fontWeight": 800, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 240, "delayMs": 0, "from": { "offsetY": 16, "opacity": 0 } } }
+    },
+    {
+      "id": "row2",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.5, "width": 0.9 },
+      "style": { "fontScale": 1.45, "fontWeight": 900, "color": "#FFFFFF" },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 110, "from": { "offsetY": 18, "opacity": 0 } } }
+    },
+    {
+      "id": "row3",
+      "type": "banner",
+      "textBinding": "climaxText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.78, "width": 0.72 },
+      "style": {
+        "fontScale": 0.98,
+        "fontWeight": 900,
+        "color": "#171717",
+        "fill": "#F4D35E",
+        "fillBinding": "goldColor",
+        "radius": 4,
+        "paddingH": 14,
+        "paddingV": 4
+      },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 280, "delayMs": 220, "from": { "scale": 0.72, "opacity": 0 } } }
+    }
+  ]
+}

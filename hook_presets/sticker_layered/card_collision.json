@@ -1,0 +1,57 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "card_collision",
+    "name": "Card Collision",
+    "category": "sticker_layered",
+    "description": "Two overlapping tilted cards colliding with separate words"
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Orange Card", "default": "ඉතින් අද අපි" },
+    "bottomLineText": { "type": "text", "label": "Violet Card", "default": "DIGITAL PRODUCT" },
+    "cardOneColor": { "type": "color", "label": "Card 1", "default": "#FF7043" },
+    "cardTwoColor": { "type": "color", "label": "Card 2", "default": "#6C4AB6" }
+  },
+  "layers": [
+    {
+      "id": "card_one",
+      "type": "banner",
+      "textBinding": "topLineText",
+      "zIndex": 15,
+      "transform": { "rotation": -0.07 },
+      "layout": { "x": 0.42, "y": 0.36, "width": 0.72 },
+      "style": {
+        "fontScale": 0.92,
+        "fontWeight": 900,
+        "color": "#FFF4E6",
+        "fill": "#FF7043",
+        "fillBinding": "cardOneColor",
+        "radius": 10,
+        "paddingH": 16,
+        "paddingV": 7,
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 10, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 0, "from": { "offsetX": -28, "opacity": 0 } } }
+    },
+    {
+      "id": "card_two",
+      "type": "banner",
+      "textBinding": "bottomLineText",
+      "zIndex": 20,
+      "transform": { "rotation": 0.05 },
+      "layout": { "x": 0.56, "y": 0.62, "width": 0.76 },
+      "style": {
+        "fontScale": 0.96,
+        "fontWeight": 900,
+        "color": "#FFF4E6",
+        "fill": "#6C4AB6",
+        "fillBinding": "cardTwoColor",
+        "radius": 10,
+        "paddingH": 16,
+        "paddingV": 7,
+        "shadow": { "color": "#000000", "opacity": 0.5, "blur": 12, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 120, "from": { "offsetX": 28, "opacity": 0 } } }
+    }
+  ]
+}

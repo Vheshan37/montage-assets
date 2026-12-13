@@ -1,0 +1,72 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "serif_stack",
+    "name": "Serif Stack",
+    "category": "editorial",
+    "description": "Editorial cream headline with hand-drawn red oval kicker"
+  },
+  "parameters": {
+    "kickerText": { "type": "text", "label": "Oval Kicker", "default": "ඉතින් අද" },
+    "heroText": { "type": "text", "label": "Hero Word", "default": "කතා" },
+    "bodyText": { "type": "text", "label": "Bottom Line", "default": "කරමු DIGITAL PRODUCT" },
+    "ovalColor": { "type": "color", "label": "Oval Color", "default": "#C84B3A" }
+  },
+  "layers": [
+    {
+      "id": "kicker_oval",
+      "type": "path",
+      "path": "hand_drawn_oval",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.2, "width": 0.44, "height": 0.16 },
+      "style": { "color": "#C84B3A", "colorBinding": "ovalColor" },
+      "animation": { "in": { "type": "hand_draw", "durationMs": 380, "delayMs": 40 } }
+    },
+    {
+      "id": "kicker_text",
+      "type": "text",
+      "textBinding": "kickerText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.2, "width": 0.42 },
+      "style": {
+        "fontScale": 0.72,
+        "fontWeight": 800,
+        "color": "#F3EBDD"
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 0, "from": { "offsetY": 8, "opacity": 0 } } }
+    },
+    {
+      "id": "hero",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.48, "width": 0.85 },
+      "style": {
+        "fontScale": 1.65,
+        "fontWeight": 900,
+        "color": "#F3EBDD",
+        "shadow": { "color": "#000000", "opacity": 0.4, "blur": 12, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 320, "delayMs": 120, "from": { "scale": 1.18, "opacity": 0 } } }
+    },
+    {
+      "id": "body",
+      "type": "banner",
+      "textBinding": "bodyText",
+      "zIndex": 20,
+      "transform": { "rotation": -0.015 },
+      "layout": { "x": 0.5, "y": 0.76, "width": 0.9 },
+      "style": {
+        "fontScale": 0.84,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "fill": "#C84B3A",
+        "fillBinding": "ovalColor",
+        "radius": 6,
+        "paddingH": 16,
+        "paddingV": 5
+      },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 300, "delayMs": 220 } }
+    }
+  ]
+}

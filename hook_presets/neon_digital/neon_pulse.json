@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "neon_pulse",
+    "name": "Neon Pulse",
+    "category": "neon_digital",
+    "description": "Cyan headline with glowing magenta neon bloom"
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Top Line", "default": "ඉතින් අද අපි" },
+    "bottomLineText": { "type": "text", "label": "Neon Line", "default": "DIGITAL PRODUCT" },
+    "cyanColor": { "type": "color", "label": "Top Color", "default": "#00F5D4" },
+    "magentaColor": { "type": "color", "label": "Glow Color", "default": "#FF4D9D" }
+  },
+  "layers": [
+    {
+      "id": "top_neon",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.36, "width": 0.9 },
+      "style": {
+        "fontScale": 0.94,
+        "fontWeight": 800,
+        "color": "#00F5D4",
+        "colorBinding": "cyanColor",
+        "shadow": { "color": "#00F5D4", "opacity": 0.7, "blur": 16, "offsetY": 0 }
+      },
+      "animation": { "in": { "type": "glow_bloom", "durationMs": 320, "delayMs": 0, "from": { "scale": 0.84, "opacity": 0 } } }
+    },
+    {
+      "id": "bottom_neon",
+      "type": "text",
+      "textBinding": "bottomLineText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.62, "width": 0.94 },
+      "style": {
+        "fontScale": 1.15,
+        "fontWeight": 900,
+        "color": "#FF4D9D",
+        "colorBinding": "magentaColor",
+        "shadow": { "color": "#FF4D9D", "opacity": 0.85, "blur": 24, "offsetY": 0 }
+      },
+      "animation": { "in": { "type": "glow_bloom", "durationMs": 360, "delayMs": 140, "from": { "scale": 0.78, "opacity": 0 } } }
+    }
+  ]
+}

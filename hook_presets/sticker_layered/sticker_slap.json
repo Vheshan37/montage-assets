@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "sticker_slap",
+    "name": "Sticker Slap",
+    "category": "sticker_layered",
+    "description": "Overlapping cream hero & tilted yellow sticker stamp"
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Hero Word", "default": "අද" },
+    "stickerText": { "type": "text", "label": "Sticker Text", "default": "අපි" },
+    "bodyText": { "type": "text", "label": "Body Pill", "default": "කතා කරමු DIGITAL PRODUCT" },
+    "stickerColor": { "type": "color", "label": "Sticker Color", "default": "#FFD83D" }
+  },
+  "layers": [
+    {
+      "id": "hero",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 10,
+      "layout": { "x": 0.45, "y": 0.34, "width": 0.7 },
+      "style": {
+        "fontScale": 1.9,
+        "fontWeight": 900,
+        "color": "#F6EBD8",
+        "shadow": { "color": "#000000", "opacity": 0.5, "blur": 14, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 300, "delayMs": 0, "from": { "scale": 1.25, "opacity": 0 } } }
+    },
+    {
+      "id": "sticker",
+      "type": "banner",
+      "textBinding": "stickerText",
+      "zIndex": 20,
+      "transform": { "rotation": -0.09 },
+      "layout": { "x": 0.64, "y": 0.42, "width": 0.38 },
+      "style": {
+        "fontScale": 0.78,
+        "fontWeight": 900,
+        "color": "#242424",
+        "fill": "#FFD83D",
+        "fillBinding": "stickerColor",
+        "radius": 6,
+        "paddingH": 12,
+        "paddingV": 4,
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 8, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "stamp", "durationMs": 260, "delayMs": 140, "from": { "scale": 1.65, "rotation": -0.18, "opacity": 0 } } }
+    },
+    {
+      "id": "body_pill",
+      "type": "banner",
+      "textBinding": "bodyText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.7, "width": 0.9 },
+      "style": {
+        "fontScale": 0.82,
+        "fontWeight": 800,
+        "color": "#FFFFFF",
+        "fill": "#18181B",
+        "borderColor": "#F6EBD8",
+        "borderWidth": 1.2,
+        "radius": 999,
+        "paddingH": 16,
+        "paddingV": 6
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 220, "from": { "offsetY": 12, "opacity": 0 } } }
+    }
+  ]
+}

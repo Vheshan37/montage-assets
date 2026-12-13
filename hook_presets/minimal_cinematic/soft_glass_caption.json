@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "soft_glass_caption",
+    "name": "Soft Glass Caption",
+    "category": "minimal_cinematic",
+    "description": "Translucent dark slate strip with crisp white documentary text"
+  },
+  "parameters": {
+    "fullText": { "type": "text", "label": "Caption", "default": "ඉතින් අද අපි කතා කරමු DIGITAL PRODUCT එකක්" }
+  },
+  "layers": [
+    {
+      "id": "glass_strip",
+      "type": "banner",
+      "textBinding": "fullText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.52, "width": 0.9 },
+      "style": {
+        "fontScale": 0.84,
+        "fontWeight": 600,
+        "color": "#FFFFFF",
+        "fill": "#C8222A30",
+        "borderColor": "#44DCE6E8",
+        "borderWidth": 1.0,
+        "radius": 10,
+        "paddingH": 16,
+        "paddingV": 8
+      },
+      "animation": { "in": { "type": "blur_reveal", "durationMs": 320, "delayMs": 0 } }
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "notification_pop",
+    "name": "Notification Pop",
+    "category": "ui_notification",
+    "description": "Clean notification card with blue alert badge & drop bounce"
+  },
+  "parameters": {
+    "kickerText": { "type": "text", "label": "App Label", "default": "MONTAGE ALERT" },
+    "fullText": { "type": "text", "label": "Message", "default": "ඉතින් අද අපි කතා කරමු DIGITAL PRODUCT එකක්" },
+    "badgeColor": { "type": "color", "label": "Badge Color", "default": "#4D9FFF" }
+  },
+  "layers": [
+    {
+      "id": "card_bg",
+      "type": "shape",
+      "shape": "rounded_rectangle",
+      "zIndex": 5,
+      "layout": { "x": 0.5, "y": 0.52, "width": 0.88, "height": 0.44 },
+      "style": {
+        "fill": "#FFFFFF",
+        "radius": 14,
+        "shadow": { "color": "#000000", "opacity": 0.35, "blur": 16, "offsetY": 6 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 0, "easing": "easeOutBack", "from": { "offsetY": -18, "opacity": 0 } } }
+    },
+    {
+      "id": "badge",
+      "type": "banner",
+      "textBinding": "kickerText",
+      "zIndex": 15,
+      "layout": { "x": 0.3, "y": 0.32, "width": 0.42 },
+      "style": {
+        "fontScale": 0.56,
+        "fontWeight": 800,
+        "color": "#FFFFFF",
+        "fill": "#4D9FFF",
+        "fillBinding": "badgeColor",
+        "radius": 999,
+        "paddingH": 10,
+        "paddingV": 3
+      },
+      "animation": { "in": { "type": "stamp", "durationMs": 260, "delayMs": 100, "from": { "scale": 1.3, "opacity": 0 } } }
+    },
+    {
+      "id": "message",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.56, "width": 0.78 },
+      "style": {
+        "fontScale": 0.78,
+        "fontWeight": 800,
+        "color": "#222222"
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 140, "from": { "offsetY": 8, "opacity": 0 } } }
+    }
+  ]
+}

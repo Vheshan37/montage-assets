@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "marker_attack",
+    "name": "Marker Attack",
+    "category": "sticker_layered",
+    "description": "Cream hero phrase with rough red underline & curved marker arrow"
+  },
+  "parameters": {
+    "fullText": { "type": "text", "label": "Headline", "default": "ඉතින් අද අපි කතා කරමු" },
+    "markerColor": { "type": "color", "label": "Marker Ink", "default": "#E94B35" }
+  },
+  "layers": [
+    {
+      "id": "headline",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.36, "width": 0.9 },
+      "style": {
+        "fontScale": 1.05,
+        "fontWeight": 900,
+        "color": "#F8F3E8",
+        "shadow": { "color": "#000000", "opacity": 0.55, "blur": 10, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 280, "delayMs": 0, "from": { "scale": 1.2, "opacity": 0 } } }
+    },
+    {
+      "id": "marker_underline",
+      "type": "path",
+      "path": "underline",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.58, "width": 0.62, "height": 0.08 },
+      "style": { "color": "#E94B35", "colorBinding": "markerColor" },
+      "animation": { "in": { "type": "hand_draw", "durationMs": 320, "delayMs": 120 } }
+    },
+    {
+      "id": "marker_arrow",
+      "type": "path",
+      "path": "curved_arrow",
+      "zIndex": 16,
+      "layout": { "x": 0.5, "y": 0.78, "width": 0.16, "height": 0.2 },
+      "style": { "color": "#E94B35", "colorBinding": "markerColor" },
+      "animation": { "in": { "type": "hand_draw", "durationMs": 280, "delayMs": 240 } }
+    }
+  ]
+}

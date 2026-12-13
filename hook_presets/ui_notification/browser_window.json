@@ -1,0 +1,63 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "browser_window",
+    "name": "Browser Window",
+    "category": "ui_notification",
+    "description": "Retro-clean browser window frame with coral headline accent"
+  },
+  "parameters": {
+    "kickerText": { "type": "text", "label": "URL Bar", "default": "montage.app/hook" },
+    "fullText": { "type": "text", "label": "Window Copy", "default": "ඉතින් අද අපි DIGITAL PRODUCT එකක්" },
+    "accentColor": { "type": "color", "label": "Accent", "default": "#E76F51" }
+  },
+  "layers": [
+    {
+      "id": "window_frame",
+      "type": "shape",
+      "shape": "rounded_rectangle",
+      "zIndex": 5,
+      "layout": { "x": 0.5, "y": 0.52, "width": 0.88, "height": 0.62 },
+      "style": {
+        "fill": "#F1EDE4",
+        "borderColor": "#222222",
+        "borderWidth": 2.0,
+        "radius": 10,
+        "shadow": { "color": "#000000", "opacity": 0.4, "blur": 14, "offsetY": 5 }
+      },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 280, "delayMs": 0, "from": { "scale": 0.82, "opacity": 0 } } }
+    },
+    {
+      "id": "url_bar",
+      "type": "banner",
+      "textBinding": "kickerText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.3, "width": 0.74 },
+      "style": {
+        "fontScale": 0.54,
+        "fontWeight": 700,
+        "color": "#FFFFFF",
+        "fill": "#E76F51",
+        "fillBinding": "accentColor",
+        "uppercaseEnglish": false,
+        "radius": 4,
+        "paddingH": 10,
+        "paddingV": 3
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 240, "delayMs": 90, "from": { "offsetY": -4, "opacity": 0 } } }
+    },
+    {
+      "id": "window_body",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.6, "width": 0.8 },
+      "style": {
+        "fontScale": 0.84,
+        "fontWeight": 900,
+        "color": "#222222"
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 150, "from": { "offsetY": 8, "opacity": 0 } } }
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "quiet_statement",
+    "name": "Quiet Statement",
+    "category": "minimal_cinematic",
+    "description": "Two-line editorial statement with small crimson accent dot"
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Line 1", "default": "ඉතින් අද අපි" },
+    "bottomLineText": { "type": "text", "label": "Line 2", "default": "කතා කරමු DIGITAL PRODUCT" },
+    "accentColor": { "type": "color", "label": "Accent Dot", "default": "#C94B40" }
+  },
+  "layers": [
+    {
+      "id": "accent_dot",
+      "type": "shape",
+      "shape": "circle",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.22, "width": 0.045, "height": 0.08 },
+      "style": { "fill": "#C94B40", "fillBinding": "accentColor" },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 240, "delayMs": 0, "from": { "scale": 0.2, "opacity": 0 } } }
+    },
+    {
+      "id": "line1",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.44, "width": 0.88 },
+      "style": {
+        "fontScale": 0.92,
+        "fontWeight": 700,
+        "color": "#F7F5EF"
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 80, "from": { "offsetY": 8, "opacity": 0 } } }
+    },
+    {
+      "id": "line2",
+      "type": "text",
+      "textBinding": "bottomLineText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.68, "width": 0.9 },
+      "style": {
+        "fontScale": 0.92,
+        "fontWeight": 800,
+        "color": "#F7F5EF"
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 170, "from": { "offsetY": 8, "opacity": 0 } } }
+    }
+  ]
+}

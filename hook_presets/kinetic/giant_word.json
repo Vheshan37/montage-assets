@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "giant_word",
+    "name": "Giant Word",
+    "category": "kinetic",
+    "description": "Oversized full-frame hero word slam with subtle kicker"
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Giant Word", "default": "DIGITAL" },
+    "climaxText": { "type": "text", "label": "Sub Kicker", "default": "එකක්" },
+    "accentColor": { "type": "color", "label": "Accent Color", "default": "#FF6534" }
+  },
+  "layers": [
+    {
+      "id": "giant_hero",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.44, "width": 0.94 },
+      "style": {
+        "fontScale": 2.35,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "stroke": { "enabled": true, "color": "#171717", "width": 2 },
+        "shadow": { "color": "#000000", "opacity": 0.55, "blur": 16, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 320, "delayMs": 0, "from": { "scale": 1.38, "opacity": 0 } } }
+    },
+    {
+      "id": "sub_kicker",
+      "type": "banner",
+      "textBinding": "climaxText",
+      "zIndex": 20,
+      "transform": { "rotation": -0.04 },
+      "layout": { "x": 0.5, "y": 0.74, "width": 0.48 },
+      "style": {
+        "fontScale": 0.8,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "fill": "#FF6534",
+        "fillBinding": "accentColor",
+        "radius": 6,
+        "paddingH": 14,
+        "paddingV": 4
+      },
+      "animation": { "in": { "type": "stamp", "durationMs": 260, "delayMs": 160, "from": { "scale": 1.5, "opacity": 0 } } }
+    }
+  ]
+}

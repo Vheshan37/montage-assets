@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "chrome_pop",
+    "name": "Chrome Pop",
+    "category": "neon_digital",
+    "description": "Metallic cool-silver headline paired with warm amber badge"
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Chrome Word", "default": "DIGITAL" },
+    "stickerText": { "type": "text", "label": "Warm Badge", "default": "PRODUCT" },
+    "badgeColor": { "type": "color", "label": "Badge Color", "default": "#F4A261" }
+  },
+  "layers": [
+    {
+      "id": "chrome_hero",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.38, "width": 0.9 },
+      "style": {
+        "fontScale": 1.65,
+        "fontWeight": 900,
+        "color": "#F8F4EC",
+        "stroke": { "enabled": true, "color": "#3478A8", "width": 2.4 },
+        "shadow": { "color": "#3478A8", "opacity": 0.6, "blur": 16, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 320, "delayMs": 0, "from": { "scale": 1.32, "opacity": 0 } } }
+    },
+    {
+      "id": "warm_badge",
+      "type": "banner",
+      "textBinding": "stickerText",
+      "zIndex": 18,
+      "transform": { "rotation": -0.03 },
+      "layout": { "x": 0.5, "y": 0.7, "width": 0.62 },
+      "style": {
+        "fontScale": 0.88,
+        "fontWeight": 900,
+        "color": "#111827",
+        "fill": "#F4A261",
+        "fillBinding": "badgeColor",
+        "radius": 6,
+        "paddingH": 14,
+        "paddingV": 5
+      },
+      "animation": { "in": { "type": "stamp", "durationMs": 280, "delayMs": 140, "from": { "scale": 1.5, "opacity": 0 } } }
+    }
+  ]
+}

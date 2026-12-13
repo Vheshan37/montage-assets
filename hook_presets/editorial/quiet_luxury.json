@@ -1,0 +1,39 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "quiet_luxury",
+    "name": "Quiet Luxury",
+    "category": "editorial",
+    "description": "Refined cream editorial type with delicate gold underline stroke"
+  },
+  "parameters": {
+    "fullText": { "type": "text", "label": "Headline", "default": "ඉතින් අද අපි කතා කරමු" },
+    "goldColor": { "type": "color", "label": "Gold Line", "default": "#D5B879" }
+  },
+  "layers": [
+    {
+      "id": "luxury_text",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.44, "width": 0.88 },
+      "style": {
+        "fontScale": 1.05,
+        "fontWeight": 600,
+        "italic": true,
+        "color": "#F4EEE2",
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 10, "offsetY": 2 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 360, "delayMs": 0, "easing": "easeOutCubic", "from": { "offsetY": 8, "opacity": 0 } } }
+    },
+    {
+      "id": "gold_underline",
+      "type": "path",
+      "path": "underline",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.68, "width": 0.48, "height": 0.08 },
+      "style": { "color": "#D5B879", "colorBinding": "goldColor" },
+      "animation": { "in": { "type": "hand_draw", "durationMs": 420, "delayMs": 140 } }
+    }
+  ]
+}

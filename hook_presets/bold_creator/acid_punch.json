@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "acid_punch",
+    "name": "Acid Punch",
+    "category": "bold_creator",
+    "description": "Black ultra-bold text on vibrant acid-lime poster block"
+  },
+  "parameters": {
+    "kickerText": { "type": "text", "label": "Top Tag", "default": "ඉතින් අද" },
+    "fullText": { "type": "text", "label": "Block Text", "default": "අපි කතා කරමු DIGITAL PRODUCT" },
+    "blockColor": { "type": "color", "label": "Block Color", "default": "#B7FF2A" }
+  },
+  "layers": [
+    {
+      "id": "top_tag",
+      "type": "text",
+      "textBinding": "kickerText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.16, "width": 0.8 },
+      "style": {
+        "fontScale": 0.76,
+        "fontWeight": 800,
+        "color": "#F5F5F0",
+        "shadow": { "color": "#000000", "opacity": 0.6, "blur": 8, "offsetY": 2 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 220, "delayMs": 0, "from": { "offsetY": -8, "opacity": 0 } } }
+    },
+    {
+      "id": "acid_block",
+      "type": "banner",
+      "textBinding": "fullText",
+      "zIndex": 15,
+      "transform": { "rotation": -0.02 },
+      "layout": { "x": 0.5, "y": 0.56, "width": 0.88 },
+      "style": {
+        "fontScale": 1.05,
+        "fontWeight": 900,
+        "color": "#101010",
+        "fill": "#B7FF2A",
+        "fillBinding": "blockColor",
+        "radius": 6,
+        "paddingH": 16,
+        "paddingV": 10,
+        "shadow": { "color": "#B7FF2A", "opacity": 0.35, "blur": 18, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "elastic_pop", "durationMs": 280, "delayMs": 80, "from": { "scale": 0.72, "opacity": 0 } } }
+    }
+  ]
+}

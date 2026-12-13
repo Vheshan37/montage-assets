@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "sinhala_banner",
+    "name": "Sinhala Banner",
+    "category": "sinhala_first",
+    "description": "Large Sinhala-English headline over tilted red horizontal banner"
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Headline", "default": "ඉතින් අද අපි" },
+    "bottomLineText": { "type": "text", "label": "Banner Text", "default": "කතා කරමු DIGITAL PRODUCT එකක්" },
+    "bannerColor": { "type": "color", "label": "Banner Color", "default": "#D83A35" }
+  },
+  "layers": [
+    {
+      "id": "sinhala_head",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.32, "width": 0.9 },
+      "style": {
+        "fontScale": 1.28,
+        "fontWeight": 900,
+        "color": "#F5EBDC",
+        "shadow": { "color": "#000000", "opacity": 0.55, "blur": 12, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 300, "delayMs": 0, "from": { "scale": 1.22, "opacity": 0 } } }
+    },
+    {
+      "id": "red_banner",
+      "type": "banner",
+      "textBinding": "bottomLineText",
+      "zIndex": 20,
+      "transform": { "rotation": -0.02 },
+      "layout": { "x": 0.5, "y": 0.64, "width": 0.92 },
+      "style": {
+        "fontScale": 0.86,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "accentWordColor": "#FFD400",
+        "fill": "#D83A35",
+        "fillBinding": "bannerColor",
+        "radius": 6,
+        "paddingH": 16,
+        "paddingV": 6,
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 10, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 320, "delayMs": 140 } }
+    }
+  ]
+}

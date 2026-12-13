@@ -1,0 +1,49 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "action_button",
+    "name": "Action Button",
+    "category": "ui_notification",
+    "description": "High-contrast blue CTA pill button with subtle press settle"
+  },
+  "parameters": {
+    "kickerText": { "type": "text", "label": "Top Prompt", "default": "ඉතින් අද අපි" },
+    "bodyText": { "type": "text", "label": "Button Label", "default": "DIGITAL PRODUCT එකක්" },
+    "buttonColor": { "type": "color", "label": "Button Color", "default": "#2563EB" }
+  },
+  "layers": [
+    {
+      "id": "top_prompt",
+      "type": "text",
+      "textBinding": "kickerText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.26, "width": 0.8 },
+      "style": {
+        "fontScale": 0.8,
+        "fontWeight": 700,
+        "color": "#FFFFFF",
+        "shadow": { "color": "#000000", "opacity": 0.5, "blur": 8, "offsetY": 2 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 240, "delayMs": 0, "from": { "offsetY": 6, "opacity": 0 } } }
+    },
+    {
+      "id": "cta_pill",
+      "type": "banner",
+      "textBinding": "bodyText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.58, "width": 0.86 },
+      "style": {
+        "fontScale": 0.94,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "fill": "#2563EB",
+        "fillBinding": "buttonColor",
+        "radius": 999,
+        "paddingH": 20,
+        "paddingV": 8,
+        "shadow": { "color": "#2563EB", "opacity": 0.45, "blur": 16, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 280, "delayMs": 90, "from": { "scale": 1.18, "opacity": 0 } } }
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "glass_panel",
+    "name": "Glass Panel",
+    "category": "neon_digital",
+    "description": "Translucent violet-slate glass panel with crisp white typography"
+  },
+  "parameters": {
+    "kickerText": { "type": "text", "label": "Tag", "default": "AI · 2027" },
+    "fullText": { "type": "text", "label": "Headline", "default": "ඉතින් අද අපි කතා කරමු DIGITAL PRODUCT" },
+    "borderColor": { "type": "color", "label": "Glass Accent", "default": "#B8A4FF" }
+  },
+  "layers": [
+    {
+      "id": "glass_card",
+      "type": "shape",
+      "shape": "rounded_rectangle",
+      "zIndex": 5,
+      "layout": { "x": 0.5, "y": 0.52, "width": 0.9, "height": 0.52 },
+      "style": {
+        "fill": "#CC24203B",
+        "borderColor": "#B8A4FF",
+        "borderWidth": 1.4,
+        "radius": 14,
+        "shadow": { "color": "#B8A4FF", "opacity": 0.25, "blur": 18, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "blur_reveal", "durationMs": 320, "delayMs": 0 } }
+    },
+    {
+      "id": "tag",
+      "type": "text",
+      "textBinding": "kickerText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.34, "width": 0.7 },
+      "style": {
+        "fontScale": 0.62,
+        "fontWeight": 700,
+        "color": "#B8A4FF",
+        "colorBinding": "borderColor"
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 240, "delayMs": 80, "from": { "offsetY": 6, "opacity": 0 } } }
+    },
+    {
+      "id": "copy",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.56, "width": 0.82 },
+      "style": {
+        "fontScale": 0.86,
+        "fontWeight": 800,
+        "color": "#FFFFFF"
+      },
+      "animation": { "in": { "type": "blur_reveal", "durationMs": 300, "delayMs": 120 } }
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "slash_block",
+    "name": "Slash Block",
+    "category": "kinetic",
+    "description": "Diagonal crimson block slicing across bold cream headline"
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Top Line", "default": "ඉතින් අද අපි" },
+    "bottomLineText": { "type": "text", "label": "Slash Strip", "default": "DIGITAL PRODUCT එකක්" },
+    "slashColor": { "type": "color", "label": "Slash Color", "default": "#E63946" }
+  },
+  "layers": [
+    {
+      "id": "cream_head",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.34, "width": 0.9 },
+      "style": {
+        "fontScale": 1.15,
+        "fontWeight": 900,
+        "color": "#F7F3EA",
+        "shadow": { "color": "#000000", "opacity": 0.55, "blur": 12, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 280, "delayMs": 0, "from": { "scale": 1.24, "opacity": 0 } } }
+    },
+    {
+      "id": "diagonal_slash",
+      "type": "banner",
+      "textBinding": "bottomLineText",
+      "zIndex": 20,
+      "transform": { "rotation": -0.055 },
+      "layout": { "x": 0.5, "y": 0.64, "width": 0.94 },
+      "style": {
+        "fontScale": 0.92,
+        "fontWeight": 900,
+        "color": "#FFFFFF",
+        "fill": "#E63946",
+        "fillBinding": "slashColor",
+        "radius": 2,
+        "paddingH": 16,
+        "paddingV": 6,
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 10, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "mask_wipe", "durationMs": 300, "delayMs": 120 } }
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "digital_glitch",
+    "name": "Digital Glitch",
+    "category": "neon_digital",
+    "description": "Offset chromatic duplicate layers with electric blue glitch jitter"
+  },
+  "parameters": {
+    "fullText": { "type": "text", "label": "Glitch Text", "default": "DIGITAL PRODUCT" },
+    "accentColor": { "type": "color", "label": "Glitch Blue", "default": "#3478F6" }
+  },
+  "layers": [
+    {
+      "id": "ghost_blue",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 8,
+      "layout": { "x": 0.515, "y": 0.515, "width": 0.9 },
+      "style": {
+        "fontScale": 1.2,
+        "fontWeight": 900,
+        "color": "#3478F6",
+        "colorBinding": "accentColor"
+      },
+      "animation": { "in": { "type": "glitch", "durationMs": 360, "delayMs": 0 } }
+    },
+    {
+      "id": "main_ice",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.5, "width": 0.9 },
+      "style": {
+        "fontScale": 1.2,
+        "fontWeight": 900,
+        "color": "#EAF2FF",
+        "shadow": { "color": "#3478F6", "opacity": 0.55, "blur": 14, "offsetY": 0 }
+      },
+      "animation": { "in": { "type": "glitch", "durationMs": 360, "delayMs": 40 } }
+    }
+  ]
+}

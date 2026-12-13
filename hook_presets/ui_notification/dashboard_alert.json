@@ -1,0 +1,58 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "dashboard_alert",
+    "name": "Dashboard Alert",
+    "category": "ui_notification",
+    "description": "Metric card with oversized amber KPI highlight"
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Metric Value", "default": "+142%" },
+    "bodyText": { "type": "text", "label": "Metric Label", "default": "DIGITAL PRODUCT" },
+    "accentColor": { "type": "color", "label": "Metric Color", "default": "#FF9F1C" }
+  },
+  "layers": [
+    {
+      "id": "metric_card",
+      "type": "shape",
+      "shape": "rounded_rectangle",
+      "zIndex": 5,
+      "layout": { "x": 0.5, "y": 0.5, "width": 0.76, "height": 0.52 },
+      "style": {
+        "fill": "#1E222B",
+        "borderColor": "#334155",
+        "borderWidth": 1.5,
+        "radius": 14,
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 14, "offsetY": 5 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 0, "from": { "offsetY": 16, "opacity": 0 } } }
+    },
+    {
+      "id": "kpi_value",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.42, "width": 0.68 },
+      "style": {
+        "fontScale": 1.7,
+        "fontWeight": 900,
+        "color": "#FF9F1C",
+        "colorBinding": "accentColor"
+      },
+      "animation": { "in": { "type": "counter", "durationMs": 320, "delayMs": 90, "from": { "scale": 0.75, "opacity": 0 } } }
+    },
+    {
+      "id": "kpi_label",
+      "type": "text",
+      "textBinding": "bodyText",
+      "zIndex": 12,
+      "layout": { "x": 0.5, "y": 0.66, "width": 0.68 },
+      "style": {
+        "fontScale": 0.74,
+        "fontWeight": 700,
+        "color": "#E2E8F0"
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 170, "from": { "offsetY": 8, "opacity": 0 } } }
+    }
+  ]
+}

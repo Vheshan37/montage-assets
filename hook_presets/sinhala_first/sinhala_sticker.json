@@ -1,0 +1,64 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "sinhala_sticker",
+    "name": "Sinhala Sticker",
+    "category": "sinhala_first",
+    "description": "Large cream Sinhala hero with tilted amber word sticker"
+  },
+  "parameters": {
+    "heroText": { "type": "text", "label": "Sinhala Hero", "default": "ඉතින්" },
+    "stickerText": { "type": "text", "label": "Sticker Word", "default": "අද" },
+    "climaxText": { "type": "text", "label": "Bottom Word", "default": "එකක්" },
+    "stickerColor": { "type": "color", "label": "Sticker Color", "default": "#FFCF33" }
+  },
+  "layers": [
+    {
+      "id": "sin_hero",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 10,
+      "layout": { "x": 0.44, "y": 0.38, "width": 0.75 },
+      "style": {
+        "fontScale": 1.8,
+        "fontWeight": 900,
+        "color": "#F8F0DF",
+        "shadow": { "color": "#000000", "opacity": 0.5, "blur": 12, "offsetY": 4 }
+      },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 300, "delayMs": 0, "from": { "scale": 1.24, "opacity": 0 } } }
+    },
+    {
+      "id": "amber_sticker",
+      "type": "banner",
+      "textBinding": "stickerText",
+      "zIndex": 20,
+      "transform": { "rotation": -0.09 },
+      "layout": { "x": 0.66, "y": 0.45, "width": 0.38 },
+      "style": {
+        "fontScale": 0.8,
+        "fontWeight": 900,
+        "color": "#222222",
+        "fill": "#FFCF33",
+        "fillBinding": "stickerColor",
+        "radius": 5,
+        "paddingH": 12,
+        "paddingV": 4,
+        "shadow": { "color": "#000000", "opacity": 0.45, "blur": 8, "offsetY": 3 }
+      },
+      "animation": { "in": { "type": "stamp", "durationMs": 260, "delayMs": 130, "from": { "scale": 1.6, "rotation": -0.18, "opacity": 0 } } }
+    },
+    {
+      "id": "bottom_word",
+      "type": "text",
+      "textBinding": "climaxText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.74, "width": 0.85 },
+      "style": {
+        "fontScale": 1.15,
+        "fontWeight": 900,
+        "color": "#F8F0DF"
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 200, "from": { "offsetY": 10, "opacity": 0 } } }
+    }
+  ]
+}

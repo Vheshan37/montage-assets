@@ -1,0 +1,52 @@
+{
+  "schemaVersion": "1.0.0",
+  "presets": [
+    { "id": "impact_stack", "name": "Impact Stack", "category": "bold_creator", "description": "Giant hero word with overlapping tilted yellow sticker & lime climax", "assetPath": "bold_creator/impact_stack.json" },
+    { "id": "acid_punch", "name": "Acid Punch", "category": "bold_creator", "description": "Black ultra-bold text on vibrant acid-lime poster block", "assetPath": "bold_creator/acid_punch.json" },
+    { "id": "red_alert", "name": "Red Alert", "category": "bold_creator", "description": "Tilted red warning banners with high-contrast yellow accent", "assetPath": "bold_creator/red_alert.json" },
+    { "id": "warning_label", "name": "Warning Label", "category": "bold_creator", "description": "Black condensed headline with tilted yellow caution sticker", "assetPath": "bold_creator/warning_label.json" },
+    { "id": "outline_beast", "name": "Outline Beast", "category": "bold_creator", "description": "Thick white stroked headline with solid orange-red accent keyword", "assetPath": "bold_creator/outline_beast.json" },
+
+    { "id": "serif_stack", "name": "Serif Stack", "category": "editorial", "description": "Editorial cream headline with hand-drawn red oval kicker", "assetPath": "editorial/serif_stack.json" },
+    { "id": "magazine_cut", "name": "Magazine Cut", "category": "editorial", "description": "Asymmetric cream magazine title with tiny rotated side label", "assetPath": "editorial/magazine_cut.json" },
+    { "id": "swiss_grid", "name": "Swiss Grid", "category": "editorial", "description": "Strict Swiss grid with oversized orange index number & aligned type", "assetPath": "editorial/swiss_grid.json" },
+    { "id": "paper_collage", "name": "Paper Collage", "category": "editorial", "description": "Layered paper cut-out labels with warm terracotta & cream contrast", "assetPath": "editorial/paper_collage.json" },
+    { "id": "quiet_luxury", "name": "Quiet Luxury", "category": "editorial", "description": "Refined cream editorial type with delicate gold underline stroke", "assetPath": "editorial/quiet_luxury.json" },
+
+    { "id": "sticker_slap", "name": "Sticker Slap", "category": "sticker_layered", "description": "Overlapping cream hero & tilted yellow sticker stamp", "assetPath": "sticker_layered/sticker_slap.json" },
+    { "id": "circle_focus", "name": "Circle Focus", "category": "sticker_layered", "description": "Hand-drawn red oval focus with curved arrow pointer", "assetPath": "sticker_layered/circle_focus.json" },
+    { "id": "label_explosion", "name": "Label Explosion", "category": "sticker_layered", "description": "Floating colorful tag stickers orbiting one central hero phrase", "assetPath": "sticker_layered/label_explosion.json" },
+    { "id": "card_collision", "name": "Card Collision", "category": "sticker_layered", "description": "Two overlapping tilted cards colliding with separate words", "assetPath": "sticker_layered/card_collision.json" },
+    { "id": "marker_attack", "name": "Marker Attack", "category": "sticker_layered", "description": "Cream hero phrase with rough red underline & curved marker arrow", "assetPath": "sticker_layered/marker_attack.json" },
+
+    { "id": "neon_pulse", "name": "Neon Pulse", "category": "neon_digital", "description": "Cyan headline with glowing magenta neon bloom", "assetPath": "neon_digital/neon_pulse.json" },
+    { "id": "digital_glitch", "name": "Digital Glitch", "category": "neon_digital", "description": "Offset chromatic duplicate layers with electric blue glitch jitter", "assetPath": "neon_digital/digital_glitch.json" },
+    { "id": "glass_panel", "name": "Glass Panel", "category": "neon_digital", "description": "Translucent violet-slate glass panel with crisp white typography", "assetPath": "neon_digital/glass_panel.json" },
+    { "id": "terminal_type", "name": "Terminal Type", "category": "neon_digital", "description": "Developer console card with lime-green command headline", "assetPath": "neon_digital/terminal_type.json" },
+    { "id": "chrome_pop", "name": "Chrome Pop", "category": "neon_digital", "description": "Metallic cool-silver headline paired with warm amber badge", "assetPath": "neon_digital/chrome_pop.json" },
+
+    { "id": "film_caption", "name": "Film Caption", "category": "minimal_cinematic", "description": "Clean cinema subtitle with subtle soft drop shadow", "assetPath": "minimal_cinematic/film_caption.json" },
+    { "id": "soft_serif", "name": "Soft Serif", "category": "minimal_cinematic", "description": "Warm parchment editorial phrase with thin divider line", "assetPath": "minimal_cinematic/soft_serif.json" },
+    { "id": "single_emphasis", "name": "Single Emphasis", "category": "minimal_cinematic", "description": "Clean white sentence highlighting only the final keyword in gold", "assetPath": "minimal_cinematic/single_emphasis.json" },
+    { "id": "soft_glass_caption", "name": "Soft Glass Caption", "category": "minimal_cinematic", "description": "Translucent dark slate strip with crisp white documentary text", "assetPath": "minimal_cinematic/soft_glass_caption.json" },
+    { "id": "quiet_statement", "name": "Quiet Statement", "category": "minimal_cinematic", "description": "Two-line editorial statement with small crimson accent dot", "assetPath": "minimal_cinematic/quiet_statement.json" },
+
+    { "id": "notification_pop", "name": "Notification Pop", "category": "ui_notification", "description": "Clean notification card with blue alert badge & drop bounce", "assetPath": "ui_notification/notification_pop.json" },
+    { "id": "chat_bubble", "name": "Chat Bubble", "category": "ui_notification", "description": "Two alternating chat bubbles with WhatsApp-inspired emphasis", "assetPath": "ui_notification/chat_bubble.json" },
+    { "id": "dashboard_alert", "name": "Dashboard Alert", "category": "ui_notification", "description": "Metric card with oversized amber KPI highlight", "assetPath": "ui_notification/dashboard_alert.json" },
+    { "id": "action_button", "name": "Action Button", "category": "ui_notification", "description": "High-contrast blue CTA pill button with subtle press settle", "assetPath": "ui_notification/action_button.json" },
+    { "id": "browser_window", "name": "Browser Window", "category": "ui_notification", "description": "Retro-clean browser window frame with coral headline accent", "assetPath": "ui_notification/browser_window.json" },
+
+    { "id": "vertical_stack", "name": "Vertical Stack", "category": "kinetic", "description": "Words build vertically layer by layer with bright gold climax", "assetPath": "kinetic/vertical_stack.json" },
+    { "id": "giant_word", "name": "Giant Word", "category": "kinetic", "description": "Oversized full-frame hero word slam with subtle kicker", "assetPath": "kinetic/giant_word.json" },
+    { "id": "word_scatter", "name": "Word Scatter", "category": "kinetic", "description": "Vibrant words gather from opposite directions into alignment", "assetPath": "kinetic/word_scatter.json" },
+    { "id": "slash_block", "name": "Slash Block", "category": "kinetic", "description": "Diagonal crimson block slicing across bold cream headline", "assetPath": "kinetic/slash_block.json" },
+    { "id": "perspective_zoom", "name": "Perspective Zoom", "category": "kinetic", "description": "Words surge from background into foreground with amber accent", "assetPath": "kinetic/perspective_zoom.json" },
+
+    { "id": "sinhala_hero", "name": "Sinhala Hero", "category": "sinhala_first", "description": "Giant warm Sinhala word with small crimson English kicker", "assetPath": "sinhala_first/sinhala_hero.json" },
+    { "id": "sinhala_editorial", "name": "Sinhala Editorial", "category": "sinhala_first", "description": "Warm parchment Sinhala headline with condensed crimson label", "assetPath": "sinhala_first/sinhala_editorial.json" },
+    { "id": "sinhala_sticker", "name": "Sinhala Sticker", "category": "sinhala_first", "description": "Large cream Sinhala hero with tilted amber word sticker", "assetPath": "sinhala_first/sinhala_sticker.json" },
+    { "id": "sinhala_banner", "name": "Sinhala Banner", "category": "sinhala_first", "description": "Large Sinhala-English headline over tilted red horizontal banner", "assetPath": "sinhala_first/sinhala_banner.json" },
+    { "id": "sinhala_neon", "name": "Sinhala Neon", "category": "sinhala_first", "description": "Heavy Sinhala headline with bright lime neon glow climax", "assetPath": "sinhala_first/sinhala_neon.json" }
+  ]
+}

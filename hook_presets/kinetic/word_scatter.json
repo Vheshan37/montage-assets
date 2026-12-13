@@ -1,0 +1,47 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "word_scatter",
+    "name": "Word Scatter",
+    "category": "kinetic",
+    "description": "Vibrant words gather from opposite directions into alignment"
+  },
+  "parameters": {
+    "kickerText": { "type": "text", "label": "Left Word", "default": "ඉතින්" },
+    "heroText": { "type": "text", "label": "Center Word", "default": "DIGITAL" },
+    "climaxText": { "type": "text", "label": "Right Word", "default": "එකක්" },
+    "pinkColor": { "type": "color", "label": "Pink Accent", "default": "#F72585" },
+    "cyanColor": { "type": "color", "label": "Cyan Accent", "default": "#4CC9F0" }
+  },
+  "layers": [
+    {
+      "id": "left_word",
+      "type": "text",
+      "textBinding": "kickerText",
+      "zIndex": 12,
+      "transform": { "rotation": -0.05 },
+      "layout": { "x": 0.3, "y": 0.28, "width": 0.5 },
+      "style": { "fontScale": 1.0, "fontWeight": 900, "color": "#F72585", "colorBinding": "pinkColor" },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 0, "from": { "offsetX": -34, "opacity": 0 } } }
+    },
+    {
+      "id": "center_word",
+      "type": "text",
+      "textBinding": "heroText",
+      "zIndex": 15,
+      "layout": { "x": 0.5, "y": 0.52, "width": 0.9 },
+      "style": { "fontScale": 1.5, "fontWeight": 900, "color": "#FFF1E6" },
+      "animation": { "in": { "type": "impact_slam", "durationMs": 280, "delayMs": 90, "from": { "scale": 1.35, "opacity": 0 } } }
+    },
+    {
+      "id": "right_word",
+      "type": "text",
+      "textBinding": "climaxText",
+      "zIndex": 14,
+      "transform": { "rotation": 0.05 },
+      "layout": { "x": 0.7, "y": 0.76, "width": 0.5 },
+      "style": { "fontScale": 1.05, "fontWeight": 900, "color": "#4CC9F0", "colorBinding": "cyanColor" },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 280, "delayMs": 170, "from": { "offsetX": 34, "opacity": 0 } } }
+    }
+  ]
+}

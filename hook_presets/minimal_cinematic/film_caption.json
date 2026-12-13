@@ -1,0 +1,29 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "film_caption",
+    "name": "Film Caption",
+    "category": "minimal_cinematic",
+    "description": "Clean cinema subtitle with subtle soft drop shadow"
+  },
+  "parameters": {
+    "fullText": { "type": "text", "label": "Caption", "default": "ඉතින් අද අපි කතා කරමු DIGITAL PRODUCT එකක්" }
+  },
+  "layers": [
+    {
+      "id": "subtitle",
+      "type": "text",
+      "textBinding": "fullText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.56, "width": 0.92 },
+      "style": {
+        "fontScale": 0.82,
+        "fontWeight": 600,
+        "color": "#FFFFFF",
+        "uppercaseEnglish": false,
+        "shadow": { "color": "#181818", "opacity": 0.85, "blur": 8, "offsetY": 2 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 340, "delayMs": 0, "easing": "easeOutCubic", "from": { "offsetY": 6, "opacity": 0 } } }
+    }
+  ]
+}

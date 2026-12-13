@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "1.0.0",
+  "asset": {
+    "id": "sinhala_neon",
+    "name": "Sinhala Neon",
+    "category": "sinhala_first",
+    "description": "Heavy Sinhala headline with bright lime neon glow climax"
+  },
+  "parameters": {
+    "topLineText": { "type": "text", "label": "Lead Line", "default": "ඉතින් අද අපි" },
+    "climaxText": { "type": "text", "label": "Lime Glow Word", "default": "එකක්" },
+    "glowColor": { "type": "color", "label": "Glow Color", "default": "#C7FF4A" }
+  },
+  "layers": [
+    {
+      "id": "lead_sin",
+      "type": "text",
+      "textBinding": "topLineText",
+      "zIndex": 10,
+      "layout": { "x": 0.5, "y": 0.28, "width": 0.9 },
+      "style": {
+        "fontScale": 0.94,
+        "fontWeight": 800,
+        "color": "#F8F8EF",
+        "shadow": { "color": "#000000", "opacity": 0.6, "blur": 10, "offsetY": 2 }
+      },
+      "animation": { "in": { "type": "fade_slide", "durationMs": 260, "delayMs": 0, "from": { "offsetY": 8, "opacity": 0 } } }
+    },
+    {
+      "id": "lime_glow",
+      "type": "text",
+      "textBinding": "climaxText",
+      "zIndex": 20,
+      "layout": { "x": 0.5, "y": 0.62, "width": 0.9 },
+      "style": {
+        "fontScale": 2.05,
+        "fontWeight": 900,
+        "color": "#C7FF4A",
+        "colorBinding": "glowColor",
+        "shadow": { "color": "#C7FF4A", "opacity": 0.78, "blur": 26, "offsetY": 0 }
+      },
+      "animation": { "in": { "type": "glow_bloom", "durationMs": 360, "delayMs": 130, "from": { "scale": 0.75, "opacity": 0 } } }
+    }
+  ]
+}
